@@ -1,0 +1,13 @@
+# Ana sayfa: kelime kovalamacası
+
+Üst bölümdeki statik kürenin yerine neon pist üzerinde kelimeleri kovalayan 3D görünümlü kız karakter eklendi. Splash karakteri referansıyla üretilen sekiz pozlu sprite sheet kullanılır: `assets/images/home_runner.png`. Sahne gerçek zamanlı 3D model değil; sprite döngüsü, zıplama, koşan kelime ayakları, hız çizgileri, perspektif pist ve ışık parçacıkları Flutter Canvas ile hareket eder.
+
+7,2 saniyelik koşunun sonunda karakter learn kelimesini yakalar. Bir kelime kaçarken ‘Hey! Kaçma!’, yakalandığında ‘Yakaladım!’ balonu görünür. İngilizce yerelleştirme desteklenir. Öğrenme verisine veya sayacına sahte ilerleme eklenmez. Sahne 9 saniye dinlenip tekrar başlar; erişilebilir duraklat/oynat düğmesi bulunur. Hareket azaltma açıkken sabit sahne gösterilir.
+
+Sekme gizlendiğinde, uygulama arka plana geçtiğinde ve sahne kaydırılarak görünümden çıktığında ticker ve tekrar zamanlayıcısı durur. Splash görünürken alt ağaç TickerMode ile durdurulur; kovalamaca ana sayfa görünür olduğunda başlar. Ana sayfadaki öğrenme, favori, seslendirme ve yönlendirme işlevleri korunur.
+
+Kaynak: `lib/features/home/presentation/widgets/home_word_chase.dart`. Test: `test/home_chase_test.dart`. Hareketli önizleme: `build/wordly-home-chase.gif`. Görsel yerleşik imagegen aracıyla üretildi; çalışma zamanında ağ/harici animasyon paketi gerekmez.
+
+## Üretim istemi
+
+Use case: stylized-concept. Transparent production animation sprite sheet for Wordly, an English learning app. Create an eight-frame running cycle of a friendly adult female cartoon learning companion inspired by the reference's face, big brown eyes, long chestnut hair, freckles and violet palette. Full body, modest purple tracksuit and white sneakers, happy playful expression, running toward the RIGHT in 3/4 side view, arms reaching to catch runaway vocabulary. Beautiful polished 3D animated movie rendering, soft sculpted surfaces, violet and electric blue rim lighting. Normal complete hairstyle. Layout: EXACTLY FOUR columns and TWO rows of EIGHT equal cells on a 2048x1024 transparent canvas. One full body character per cell, centered with generous transparent gutters, all feet on the same baseline. Each cell a DIFFERENT consecutive running pose: extended stride, contact, passing, airborne, opposite stride, opposite contact, opposite passing, opposite airborne. Keep figure scale and proportions identical between cells. Visibly animate the arms and legs between poses. Keep every sprite fully inside its own cell with 40px empty padding. Real transparent alpha background, no grid lines, no text or labels, no other objects. This is a wholesome playful mobile learning app asset.

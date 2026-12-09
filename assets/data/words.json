@@ -1,0 +1,9002 @@
+[
+  {
+    "id": 1,
+    "word": "morning",
+    "pronunciation": "/mˈɔɹnɪŋ/",
+    "meaning": "sabah",
+    "example": "I walk in the morning.",
+    "exampleTranslation": "Sabah yürürüm.",
+    "level": "A1"
+  },
+  {
+    "id": 2,
+    "word": "evening",
+    "pronunciation": "/ˈivnɪŋ/",
+    "meaning": "akşam",
+    "example": "We usually cook in the evening.",
+    "exampleTranslation": "Genellikle akşam yemek yaparız.",
+    "level": "A1"
+  },
+  {
+    "id": 3,
+    "word": "night",
+    "pronunciation": "/nˈaɪt/",
+    "meaning": "gece",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 4,
+    "word": "day",
+    "pronunciation": "/dˈeɪ/",
+    "meaning": "gün",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 5,
+    "word": "week",
+    "pronunciation": "/wˈik/",
+    "meaning": "hafta",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 6,
+    "word": "month",
+    "pronunciation": "/mˈʌnθ/",
+    "meaning": "ay",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 7,
+    "word": "year",
+    "pronunciation": "/jˈɪɹ/",
+    "meaning": "yıl",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 8,
+    "word": "today",
+    "pronunciation": "/tʌdˈeɪ/",
+    "meaning": "bugün",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 9,
+    "word": "tomorrow",
+    "pronunciation": "/tʌmˈɑɹˌoʊ/",
+    "meaning": "yarın",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 10,
+    "word": "yesterday",
+    "pronunciation": "/jˈɛstɝdˌeɪ/",
+    "meaning": "dün",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 11,
+    "word": "time",
+    "pronunciation": "/tˈaɪm/",
+    "meaning": "zaman",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 12,
+    "word": "hour",
+    "pronunciation": "/ˈaʊɝ/",
+    "meaning": "saat",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 13,
+    "word": "minute",
+    "pronunciation": "/mˈɪnʌt/",
+    "meaning": "dakika",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 14,
+    "word": "home",
+    "pronunciation": "/hˈoʊm/",
+    "meaning": "ev",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 15,
+    "word": "house",
+    "pronunciation": "/hˈaʊs/",
+    "meaning": "ev",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 16,
+    "word": "room",
+    "pronunciation": "/ɹˈum/",
+    "meaning": "oda",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 17,
+    "word": "door",
+    "pronunciation": "/dˈɔɹ/",
+    "meaning": "kapı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 18,
+    "word": "window",
+    "pronunciation": "/wˈɪndoʊ/",
+    "meaning": "pencere",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 19,
+    "word": "table",
+    "pronunciation": "/tˈeɪbʌl/",
+    "meaning": "masa",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 20,
+    "word": "chair",
+    "pronunciation": "/tʃˈɛɹ/",
+    "meaning": "sandalye",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 21,
+    "word": "bed",
+    "pronunciation": "/bˈɛd/",
+    "meaning": "yatak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 22,
+    "word": "book",
+    "pronunciation": "/bˈʊk/",
+    "meaning": "kitap",
+    "example": "I read a book every week.",
+    "exampleTranslation": "Her hafta bir kitap okurum.",
+    "level": "A1"
+  },
+  {
+    "id": 23,
+    "word": "pen",
+    "pronunciation": "/pˈɛn/",
+    "meaning": "kalem",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 24,
+    "word": "paper",
+    "pronunciation": "/pˈeɪpɝ/",
+    "meaning": "kâğıt",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 25,
+    "word": "school",
+    "pronunciation": "/skˈul/",
+    "meaning": "okul",
+    "example": "The children go to school by bus.",
+    "exampleTranslation": "Çocuklar okula otobüsle gider.",
+    "level": "A1"
+  },
+  {
+    "id": 26,
+    "word": "teacher",
+    "pronunciation": "/tˈitʃɝ/",
+    "meaning": "öğretmen",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 27,
+    "word": "student",
+    "pronunciation": "/stˈudʌnt/",
+    "meaning": "öğrenci",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 28,
+    "word": "friend",
+    "pronunciation": "/fɹˈɛnd/",
+    "meaning": "arkadaş",
+    "example": "My friend lives nearby.",
+    "exampleTranslation": "Arkadaşım yakında oturuyor.",
+    "level": "A1"
+  },
+  {
+    "id": 29,
+    "word": "family",
+    "pronunciation": "/fˈæmʌli/",
+    "meaning": "aile",
+    "example": "My family is very important to me.",
+    "exampleTranslation": "Ailem benim için çok önemlidir.",
+    "level": "A1"
+  },
+  {
+    "id": 30,
+    "word": "mother",
+    "pronunciation": "/mˈʌðɝ/",
+    "meaning": "anne",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 31,
+    "word": "father",
+    "pronunciation": "/fˈɑðɝ/",
+    "meaning": "baba",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 32,
+    "word": "sister",
+    "pronunciation": "/sˈɪstɝ/",
+    "meaning": "kız kardeş",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 33,
+    "word": "brother",
+    "pronunciation": "/bɹˈʌðɝ/",
+    "meaning": "erkek kardeş",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 34,
+    "word": "child",
+    "pronunciation": "/tʃˈaɪld/",
+    "meaning": "çocuk",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 35,
+    "word": "baby",
+    "pronunciation": "/bˈeɪbi/",
+    "meaning": "bebek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 36,
+    "word": "man",
+    "pronunciation": "/mˈæn/",
+    "meaning": "adam",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 37,
+    "word": "woman",
+    "pronunciation": "/wˈʊmʌn/",
+    "meaning": "kadın",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 38,
+    "word": "person",
+    "pronunciation": "/pˈɝsʌn/",
+    "meaning": "kişi",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 39,
+    "word": "name",
+    "pronunciation": "/nˈeɪm/",
+    "meaning": "isim",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 40,
+    "word": "city",
+    "pronunciation": "/sˈɪti/",
+    "meaning": "şehir",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 41,
+    "word": "country",
+    "pronunciation": "/kˈʌntɹi/",
+    "meaning": "ülke",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 42,
+    "word": "street",
+    "pronunciation": "/stɹˈit/",
+    "meaning": "sokak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 43,
+    "word": "car",
+    "pronunciation": "/kˈɑɹ/",
+    "meaning": "araba",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 44,
+    "word": "bus",
+    "pronunciation": "/bˈʌs/",
+    "meaning": "otobüs",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 45,
+    "word": "train",
+    "pronunciation": "/tɹˈeɪn/",
+    "meaning": "tren",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 46,
+    "word": "water",
+    "pronunciation": "/wˈɔtɝ/",
+    "meaning": "su",
+    "example": "Please drink some water.",
+    "exampleTranslation": "Lütfen biraz su iç.",
+    "level": "A1"
+  },
+  {
+    "id": 47,
+    "word": "food",
+    "pronunciation": "/fˈud/",
+    "meaning": "yiyecek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 48,
+    "word": "bread",
+    "pronunciation": "/bɹˈɛd/",
+    "meaning": "ekmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 49,
+    "word": "milk",
+    "pronunciation": "/mˈɪlk/",
+    "meaning": "süt",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 50,
+    "word": "coffee",
+    "pronunciation": "/kˈɑfi/",
+    "meaning": "kahve",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 51,
+    "word": "tea",
+    "pronunciation": "/tˈi/",
+    "meaning": "çay",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 52,
+    "word": "apple",
+    "pronunciation": "/ˈæpʌl/",
+    "meaning": "elma",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 53,
+    "word": "banana",
+    "pronunciation": "/bʌnˈænʌ/",
+    "meaning": "muz",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 54,
+    "word": "orange",
+    "pronunciation": "/ˈɔɹʌndʒ/",
+    "meaning": "portakal",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 55,
+    "word": "egg",
+    "pronunciation": "/ˈɛɡ/",
+    "meaning": "yumurta",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 56,
+    "word": "rice",
+    "pronunciation": "/ɹˈaɪs/",
+    "meaning": "pirinç",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 57,
+    "word": "meat",
+    "pronunciation": "/mˈit/",
+    "meaning": "et",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 58,
+    "word": "fish",
+    "pronunciation": "/fˈɪʃ/",
+    "meaning": "balık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 59,
+    "word": "dog",
+    "pronunciation": "/dˈɔɡ/",
+    "meaning": "köpek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 60,
+    "word": "cat",
+    "pronunciation": "/kˈæt/",
+    "meaning": "kedi",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 61,
+    "word": "bird",
+    "pronunciation": "/bˈɝd/",
+    "meaning": "kuş",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 62,
+    "word": "sun",
+    "pronunciation": "/sˈʌn/",
+    "meaning": "güneş",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 63,
+    "word": "rain",
+    "pronunciation": "/ɹˈeɪn/",
+    "meaning": "yağmur",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 64,
+    "word": "snow",
+    "pronunciation": "/snˈoʊ/",
+    "meaning": "kar",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 65,
+    "word": "sky",
+    "pronunciation": "/skˈaɪ/",
+    "meaning": "gökyüzü",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 66,
+    "word": "sea",
+    "pronunciation": "/sˈi/",
+    "meaning": "deniz",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 67,
+    "word": "tree",
+    "pronunciation": "/tɹˈi/",
+    "meaning": "ağaç",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 68,
+    "word": "flower",
+    "pronunciation": "/flˈaʊɝ/",
+    "meaning": "çiçek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 69,
+    "word": "red",
+    "pronunciation": "/ɹˈɛd/",
+    "meaning": "kırmızı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 70,
+    "word": "blue",
+    "pronunciation": "/blˈu/",
+    "meaning": "mavi",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 71,
+    "word": "green",
+    "pronunciation": "/ɡɹˈin/",
+    "meaning": "yeşil",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 72,
+    "word": "black",
+    "pronunciation": "/blˈæk/",
+    "meaning": "siyah",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 73,
+    "word": "white",
+    "pronunciation": "/wˈaɪt/",
+    "meaning": "beyaz",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 74,
+    "word": "big",
+    "pronunciation": "/bˈɪɡ/",
+    "meaning": "büyük",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 75,
+    "word": "small",
+    "pronunciation": "/smˈɔl/",
+    "meaning": "küçük",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 76,
+    "word": "good",
+    "pronunciation": "/ɡˈʊd/",
+    "meaning": "iyi",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 77,
+    "word": "bad",
+    "pronunciation": "/bˈæd/",
+    "meaning": "kötü",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 78,
+    "word": "happy",
+    "pronunciation": "/hˈæpi/",
+    "meaning": "mutlu",
+    "example": "She looks happy today.",
+    "exampleTranslation": "Bugün mutlu görünüyor.",
+    "level": "A1"
+  },
+  {
+    "id": 79,
+    "word": "sad",
+    "pronunciation": "/sˈæd/",
+    "meaning": "üzgün",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 80,
+    "word": "hot",
+    "pronunciation": "/hˈɑt/",
+    "meaning": "sıcak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 81,
+    "word": "cold",
+    "pronunciation": "/kˈoʊld/",
+    "meaning": "soğuk",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 82,
+    "word": "new",
+    "pronunciation": "/nˈu/",
+    "meaning": "yeni",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 83,
+    "word": "old",
+    "pronunciation": "/ˈoʊld/",
+    "meaning": "eski",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 84,
+    "word": "easy",
+    "pronunciation": "/ˈizi/",
+    "meaning": "kolay",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 85,
+    "word": "hard",
+    "pronunciation": "/hˈɑɹd/",
+    "meaning": "zor",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 86,
+    "word": "beautiful",
+    "pronunciation": "/bjˈutʌfʌl/",
+    "meaning": "güzel",
+    "example": "This city is beautiful.",
+    "exampleTranslation": "Bu şehir çok güzel.",
+    "level": "A1"
+  },
+  {
+    "id": 87,
+    "word": "fast",
+    "pronunciation": "/fˈæst/",
+    "meaning": "hızlı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 88,
+    "word": "slow",
+    "pronunciation": "/slˈoʊ/",
+    "meaning": "yavaş",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 89,
+    "word": "open",
+    "pronunciation": "/ˈoʊpʌn/",
+    "meaning": "açmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 90,
+    "word": "close",
+    "pronunciation": "/klˈoʊs/",
+    "meaning": "kapatmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 91,
+    "word": "read",
+    "pronunciation": "/ɹˈɛd/",
+    "meaning": "okumak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 92,
+    "word": "write",
+    "pronunciation": "/ɹˈaɪt/",
+    "meaning": "yazmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 93,
+    "word": "speak",
+    "pronunciation": "/spˈik/",
+    "meaning": "konuşmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 94,
+    "word": "listen",
+    "pronunciation": "/lˈɪsʌn/",
+    "meaning": "dinlemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 95,
+    "word": "walk",
+    "pronunciation": "/wˈɔk/",
+    "meaning": "yürümek",
+    "example": "I walk to work every day.",
+    "exampleTranslation": "Her gün işe yürüyerek giderim.",
+    "level": "A1"
+  },
+  {
+    "id": 96,
+    "word": "run",
+    "pronunciation": "/ɹˈʌn/",
+    "meaning": "koşmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 97,
+    "word": "eat",
+    "pronunciation": "/ˈit/",
+    "meaning": "yemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 98,
+    "word": "drink",
+    "pronunciation": "/dɹˈɪŋk/",
+    "meaning": "içmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 99,
+    "word": "yes",
+    "pronunciation": "/jˈɛs/",
+    "meaning": "evet",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 100,
+    "word": "no",
+    "pronunciation": "/nˈoʊ/",
+    "meaning": "hayır",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A1"
+  },
+  {
+    "id": 101,
+    "word": "travel",
+    "pronunciation": "/tɹˈævʌl/",
+    "meaning": "seyahat etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 102,
+    "word": "journey",
+    "pronunciation": "/dʒˈɝni/",
+    "meaning": "yolculuk",
+    "example": "The journey took three hours.",
+    "exampleTranslation": "Yolculuk üç saat sürdü.",
+    "level": "A2"
+  },
+  {
+    "id": 103,
+    "word": "trip",
+    "pronunciation": "/tɹˈɪp/",
+    "meaning": "gezi",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 104,
+    "word": "ticket",
+    "pronunciation": "/tˈɪkʌt/",
+    "meaning": "bilet",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 105,
+    "word": "airport",
+    "pronunciation": "/ˈɛɹpˌɔɹt/",
+    "meaning": "havaalanı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 106,
+    "word": "flight",
+    "pronunciation": "/flˈaɪt/",
+    "meaning": "uçuş",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 107,
+    "word": "passport",
+    "pronunciation": "/pˈæspˌɔɹt/",
+    "meaning": "pasaport",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 108,
+    "word": "luggage",
+    "pronunciation": "/lˈʌɡʌdʒ/",
+    "meaning": "bagaj",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 109,
+    "word": "hotel",
+    "pronunciation": "/hoʊtˈɛl/",
+    "meaning": "otel",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 110,
+    "word": "reservation",
+    "pronunciation": "/ɹˌɛzɝvˈeɪʃʌn/",
+    "meaning": "rezervasyon",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 111,
+    "word": "guest",
+    "pronunciation": "/ɡˈɛst/",
+    "meaning": "misafir",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 112,
+    "word": "visitor",
+    "pronunciation": "/vˈɪzɪtɝ/",
+    "meaning": "ziyaretçi",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 113,
+    "word": "map",
+    "pronunciation": "/mˈæp/",
+    "meaning": "harita",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 114,
+    "word": "direction",
+    "pronunciation": "/dɝˈɛkʃʌn/",
+    "meaning": "yön",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 115,
+    "word": "distance",
+    "pronunciation": "/dˈɪstʌns/",
+    "meaning": "mesafe",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 116,
+    "word": "traffic",
+    "pronunciation": "/tɹˈæfɪk/",
+    "meaning": "trafik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 117,
+    "word": "station",
+    "pronunciation": "/stˈeɪʃʌn/",
+    "meaning": "istasyon",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 118,
+    "word": "platform",
+    "pronunciation": "/plˈætfˌɔɹm/",
+    "meaning": "peron",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 119,
+    "word": "vehicle",
+    "pronunciation": "/vˈihɪkʌl/",
+    "meaning": "araç",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 120,
+    "word": "bicycle",
+    "pronunciation": "/bˈaɪsɪkʌl/",
+    "meaning": "bisiklet",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 121,
+    "word": "motorcycle",
+    "pronunciation": "/mˈoʊtɝsˌaɪkʌl/",
+    "meaning": "motosiklet",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 122,
+    "word": "driver",
+    "pronunciation": "/dɹˈaɪvɝ/",
+    "meaning": "sürücü",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 123,
+    "word": "passenger",
+    "pronunciation": "/pˈæsʌndʒɝ/",
+    "meaning": "yolcu",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 124,
+    "word": "accident",
+    "pronunciation": "/ˈæksʌdʌnt/",
+    "meaning": "kaza",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 125,
+    "word": "weather",
+    "pronunciation": "/wˈɛðɝ/",
+    "meaning": "hava durumu",
+    "example": "The weather is nice today.",
+    "exampleTranslation": "Bugün hava güzel.",
+    "level": "A2"
+  },
+  {
+    "id": 126,
+    "word": "temperature",
+    "pronunciation": "/tˈɛmpɹʌtʃɝ/",
+    "meaning": "sıcaklık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 127,
+    "word": "season",
+    "pronunciation": "/sˈizʌn/",
+    "meaning": "mevsim",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 128,
+    "word": "spring",
+    "pronunciation": "/spɹˈɪŋ/",
+    "meaning": "ilkbahar",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 129,
+    "word": "summer",
+    "pronunciation": "/sˈʌmɝ/",
+    "meaning": "yaz",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 130,
+    "word": "autumn",
+    "pronunciation": "/ˈɔtʌm/",
+    "meaning": "sonbahar",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 131,
+    "word": "winter",
+    "pronunciation": "/wˈɪntɝ/",
+    "meaning": "kış",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 132,
+    "word": "cloud",
+    "pronunciation": "/klˈaʊd/",
+    "meaning": "bulut",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 133,
+    "word": "wind",
+    "pronunciation": "/wˈaɪnd/",
+    "meaning": "rüzgâr",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 134,
+    "word": "storm",
+    "pronunciation": "/stˈɔɹm/",
+    "meaning": "fırtına",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 135,
+    "word": "umbrella",
+    "pronunciation": "/ʌmbɹˈɛlʌ/",
+    "meaning": "şemsiye",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 136,
+    "word": "jacket",
+    "pronunciation": "/dʒˈækʌt/",
+    "meaning": "ceket",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 137,
+    "word": "coat",
+    "pronunciation": "/kˈoʊt/",
+    "meaning": "mont",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 138,
+    "word": "sweater",
+    "pronunciation": "/swˈɛtɝ/",
+    "meaning": "kazak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 139,
+    "word": "shirt",
+    "pronunciation": "/ʃˈɝt/",
+    "meaning": "gömlek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 140,
+    "word": "trousers",
+    "pronunciation": "/tɹˈaʊzɝz/",
+    "meaning": "pantolon",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 141,
+    "word": "skirt",
+    "pronunciation": "/skˈɝt/",
+    "meaning": "etek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 142,
+    "word": "dress",
+    "pronunciation": "/dɹˈɛs/",
+    "meaning": "elbise",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 143,
+    "word": "shoes",
+    "pronunciation": "/ʃˈuz/",
+    "meaning": "ayakkabı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 144,
+    "word": "boots",
+    "pronunciation": "/bˈuts/",
+    "meaning": "bot",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 145,
+    "word": "gloves",
+    "pronunciation": "/ɡlˈʌvz/",
+    "meaning": "eldiven",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 146,
+    "word": "hat",
+    "pronunciation": "/hˈæt/",
+    "meaning": "şapka",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 147,
+    "word": "scarf",
+    "pronunciation": "/skˈɑɹf/",
+    "meaning": "atkı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 148,
+    "word": "wallet",
+    "pronunciation": "/wˈɔlʌt/",
+    "meaning": "cüzdan",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 149,
+    "word": "bag",
+    "pronunciation": "/bˈæɡ/",
+    "meaning": "çanta",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 150,
+    "word": "key",
+    "pronunciation": "/kˈi/",
+    "meaning": "anahtar",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 151,
+    "word": "phone",
+    "pronunciation": "/fˈoʊn/",
+    "meaning": "telefon",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 152,
+    "word": "screen",
+    "pronunciation": "/skɹˈin/",
+    "meaning": "ekran",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 153,
+    "word": "keyboard",
+    "pronunciation": "/kˈibˌɔɹd/",
+    "meaning": "klavye",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 154,
+    "word": "computer",
+    "pronunciation": "/kʌmpjˈutɝ/",
+    "meaning": "bilgisayar",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 155,
+    "word": "website",
+    "pronunciation": "/wˈɛbsˌaɪt/",
+    "meaning": "internet sitesi",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 156,
+    "word": "message",
+    "pronunciation": "/mˈɛsʌdʒ/",
+    "meaning": "mesaj",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 157,
+    "word": "email",
+    "pronunciation": "/imˈeɪl/",
+    "meaning": "e-posta",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 158,
+    "word": "password",
+    "pronunciation": "/pˈæswˌɝd/",
+    "meaning": "şifre",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 159,
+    "word": "account",
+    "pronunciation": "/ʌkˈaʊnt/",
+    "meaning": "hesap",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 160,
+    "word": "photo",
+    "pronunciation": "/fˈoʊtˌoʊ/",
+    "meaning": "fotoğraf",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 161,
+    "word": "picture",
+    "pronunciation": "/pˈɪktʃɝ/",
+    "meaning": "resim",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 162,
+    "word": "camera",
+    "pronunciation": "/kˈæmɝʌ/",
+    "meaning": "kamera",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 163,
+    "word": "video",
+    "pronunciation": "/vˈɪdioʊ/",
+    "meaning": "video",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 164,
+    "word": "music",
+    "pronunciation": "/mjˈuzɪk/",
+    "meaning": "müzik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 165,
+    "word": "song",
+    "pronunciation": "/sˈɔŋ/",
+    "meaning": "şarkı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 166,
+    "word": "movie",
+    "pronunciation": "/mˈuvi/",
+    "meaning": "film",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 167,
+    "word": "story",
+    "pronunciation": "/stˈɔɹi/",
+    "meaning": "hikâye",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 168,
+    "word": "novel",
+    "pronunciation": "/nˈɑvʌl/",
+    "meaning": "roman",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 169,
+    "word": "magazine",
+    "pronunciation": "/mˈæɡʌzˌin/",
+    "meaning": "dergi",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 170,
+    "word": "newspaper",
+    "pronunciation": "/nˈuzpˌeɪpɝ/",
+    "meaning": "gazete",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 171,
+    "word": "library",
+    "pronunciation": "/lˈaɪbɹɛɹˌi/",
+    "meaning": "kütüphane",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 172,
+    "word": "museum",
+    "pronunciation": "/mjuzˈiʌm/",
+    "meaning": "müze",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 173,
+    "word": "theatre",
+    "pronunciation": "/θˈiʌtɝ/",
+    "meaning": "tiyatro",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 174,
+    "word": "concert",
+    "pronunciation": "/kˈɑnsɝt/",
+    "meaning": "konser",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 175,
+    "word": "festival",
+    "pronunciation": "/fˈɛstʌvʌl/",
+    "meaning": "festival",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 176,
+    "word": "holiday",
+    "pronunciation": "/hˈɑlʌdˌeɪ/",
+    "meaning": "tatil",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 177,
+    "word": "weekend",
+    "pronunciation": "/wˈikˌɛnd/",
+    "meaning": "hafta sonu",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 178,
+    "word": "birthday",
+    "pronunciation": "/bˈɝθdˌeɪ/",
+    "meaning": "doğum günü",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 179,
+    "word": "party",
+    "pronunciation": "/pˈɑɹti/",
+    "meaning": "parti",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 180,
+    "word": "gift",
+    "pronunciation": "/ɡˈɪft/",
+    "meaning": "hediye",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 181,
+    "word": "invitation",
+    "pronunciation": "/ˌɪnvɪtˈeɪʃʌn/",
+    "meaning": "davet",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 182,
+    "word": "meeting",
+    "pronunciation": "/mˈitɪŋ/",
+    "meaning": "toplantı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 183,
+    "word": "appointment",
+    "pronunciation": "/ʌpˈɔɪntmʌnt/",
+    "meaning": "randevu",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 184,
+    "word": "calendar",
+    "pronunciation": "/kˈælʌndɝ/",
+    "meaning": "takvim",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 185,
+    "word": "schedule",
+    "pronunciation": "/skˈɛdʒʊl/",
+    "meaning": "program",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 186,
+    "word": "plan",
+    "pronunciation": "/plˈæn/",
+    "meaning": "plan",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 187,
+    "word": "idea",
+    "pronunciation": "/aɪdˈiʌ/",
+    "meaning": "fikir",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 188,
+    "word": "question",
+    "pronunciation": "/kwˈɛstʃʌn/",
+    "meaning": "soru",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 189,
+    "word": "answer",
+    "pronunciation": "/ˈænsɝ/",
+    "meaning": "cevap",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 190,
+    "word": "problem",
+    "pronunciation": "/pɹˈɑblʌm/",
+    "meaning": "sorun",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 191,
+    "word": "solution",
+    "pronunciation": "/sʌlˈuʃʌn/",
+    "meaning": "çözüm",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 192,
+    "word": "mistake",
+    "pronunciation": "/mɪstˈeɪk/",
+    "meaning": "hata",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 193,
+    "word": "example",
+    "pronunciation": "/ɪɡzˈæmpʌl/",
+    "meaning": "örnek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 194,
+    "word": "exercise",
+    "pronunciation": "/ˈɛksɝsˌaɪz/",
+    "meaning": "alıştırma",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 195,
+    "word": "lesson",
+    "pronunciation": "/lˈɛsʌn/",
+    "meaning": "ders",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 196,
+    "word": "course",
+    "pronunciation": "/kˈɔɹs/",
+    "meaning": "kurs",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 197,
+    "word": "exam",
+    "pronunciation": "/ɪɡzˈæm/",
+    "meaning": "sınav",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 198,
+    "word": "grade",
+    "pronunciation": "/ɡɹˈeɪd/",
+    "meaning": "not",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 199,
+    "word": "subject",
+    "pronunciation": "/sʌbdʒˈɛkt/",
+    "meaning": "konu",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 200,
+    "word": "language",
+    "pronunciation": "/lˈæŋɡwʌdʒ/",
+    "meaning": "dil",
+    "example": "Learning a new language takes time.",
+    "exampleTranslation": "Yeni bir dil öğrenmek zaman alır.",
+    "level": "A2"
+  },
+  {
+    "id": 201,
+    "word": "dictionary",
+    "pronunciation": "/dˈɪkʃʌnˌɛɹi/",
+    "meaning": "sözlük",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 202,
+    "word": "translation",
+    "pronunciation": "/tɹænzlˈeɪʃʌn/",
+    "meaning": "çeviri",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 203,
+    "word": "meaning",
+    "pronunciation": "/mˈinɪŋ/",
+    "meaning": "anlam",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 204,
+    "word": "sentence",
+    "pronunciation": "/sˈɛntʌns/",
+    "meaning": "cümle",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 205,
+    "word": "grammar",
+    "pronunciation": "/ɡɹˈæmɝ/",
+    "meaning": "dil bilgisi",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 206,
+    "word": "pronunciation",
+    "pronunciation": "/pɹoʊnˌʌnsiˈeɪʃʌn/",
+    "meaning": "telaffuz",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 207,
+    "word": "accent",
+    "pronunciation": "/ʌksˈɛnt/",
+    "meaning": "aksan",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 208,
+    "word": "conversation",
+    "pronunciation": "/kˌɑnvɝsˈeɪʃʌn/",
+    "meaning": "sohbet",
+    "example": "We had a long conversation.",
+    "exampleTranslation": "Uzun bir sohbet ettik.",
+    "level": "A2"
+  },
+  {
+    "id": 209,
+    "word": "discussion",
+    "pronunciation": "/dɪskˈʌʃʌn/",
+    "meaning": "tartışma",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 210,
+    "word": "opinion",
+    "pronunciation": "/ʌpˈɪnjʌn/",
+    "meaning": "görüş",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 211,
+    "word": "advice",
+    "pronunciation": "/ædvˈaɪs/",
+    "meaning": "tavsiye",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 212,
+    "word": "suggestion",
+    "pronunciation": "/sʌdʒˈɛstʃʌn/",
+    "meaning": "öneri",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 213,
+    "word": "choice",
+    "pronunciation": "/tʃˈɔɪs/",
+    "meaning": "seçim",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 214,
+    "word": "decision",
+    "pronunciation": "/dɪsˈɪʒʌn/",
+    "meaning": "karar",
+    "example": "It was a difficult decision.",
+    "exampleTranslation": "Zor bir karardı.",
+    "level": "A2"
+  },
+  {
+    "id": 215,
+    "word": "reason",
+    "pronunciation": "/ɹˈizʌn/",
+    "meaning": "neden",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 216,
+    "word": "result",
+    "pronunciation": "/ɹɪzˈʌlt/",
+    "meaning": "sonuç",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 217,
+    "word": "goal",
+    "pronunciation": "/ɡˈoʊl/",
+    "meaning": "hedef",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 218,
+    "word": "dream",
+    "pronunciation": "/dɹˈim/",
+    "meaning": "hayal",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 219,
+    "word": "hope",
+    "pronunciation": "/hˈoʊp/",
+    "meaning": "umut",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 220,
+    "word": "future",
+    "pronunciation": "/fjˈutʃɝ/",
+    "meaning": "gelecek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 221,
+    "word": "past",
+    "pronunciation": "/pˈæst/",
+    "meaning": "geçmiş",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 222,
+    "word": "present",
+    "pronunciation": "/pɹˈɛzʌnt/",
+    "meaning": "şimdi",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 223,
+    "word": "memory",
+    "pronunciation": "/mˈɛmɝi/",
+    "meaning": "anı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 224,
+    "word": "experience",
+    "pronunciation": "/ɪkspˈɪɹiʌns/",
+    "meaning": "deneyim",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 225,
+    "word": "skill",
+    "pronunciation": "/skˈɪl/",
+    "meaning": "beceri",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 226,
+    "word": "talent",
+    "pronunciation": "/tˈælʌnt/",
+    "meaning": "yetenek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 227,
+    "word": "hobby",
+    "pronunciation": "/hˈɑbi/",
+    "meaning": "hobi",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 228,
+    "word": "interest",
+    "pronunciation": "/ˈɪntɹʌst/",
+    "meaning": "ilgi",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 229,
+    "word": "habit",
+    "pronunciation": "/hˈæbʌt/",
+    "meaning": "alışkanlık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 230,
+    "word": "routine",
+    "pronunciation": "/ɹutˈin/",
+    "meaning": "rutin",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 231,
+    "word": "health",
+    "pronunciation": "/hˈɛlθ/",
+    "meaning": "sağlık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 232,
+    "word": "illness",
+    "pronunciation": "/ˈɪlnʌs/",
+    "meaning": "hastalık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 233,
+    "word": "doctor",
+    "pronunciation": "/dˈɑktɝ/",
+    "meaning": "doktor",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 234,
+    "word": "nurse",
+    "pronunciation": "/nˈɝs/",
+    "meaning": "hemşire",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 235,
+    "word": "hospital",
+    "pronunciation": "/hˈɑspˌɪtʌl/",
+    "meaning": "hastane",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 236,
+    "word": "medicine",
+    "pronunciation": "/mˈɛdʌsʌn/",
+    "meaning": "ilaç",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 237,
+    "word": "pain",
+    "pronunciation": "/pˈeɪn/",
+    "meaning": "ağrı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 238,
+    "word": "headache",
+    "pronunciation": "/hˈɛdˌeɪk/",
+    "meaning": "baş ağrısı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 239,
+    "word": "fever",
+    "pronunciation": "/fˈivɝ/",
+    "meaning": "ateş",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 240,
+    "word": "cough",
+    "pronunciation": "/kˈɑf/",
+    "meaning": "öksürük",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 241,
+    "word": "rest",
+    "pronunciation": "/ɹˈɛst/",
+    "meaning": "dinlenme",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 242,
+    "word": "sleep",
+    "pronunciation": "/slˈip/",
+    "meaning": "uyku",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 243,
+    "word": "energy",
+    "pronunciation": "/ˈɛnɝdʒi/",
+    "meaning": "enerji",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 244,
+    "word": "strength",
+    "pronunciation": "/stɹˈɛŋkθ/",
+    "meaning": "güç",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 245,
+    "word": "weight",
+    "pronunciation": "/wˈeɪt/",
+    "meaning": "ağırlık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 246,
+    "word": "height",
+    "pronunciation": "/hˈaɪt/",
+    "meaning": "boy",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 247,
+    "word": "body",
+    "pronunciation": "/bˈɑdi/",
+    "meaning": "vücut",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 248,
+    "word": "heart",
+    "pronunciation": "/hˈɑɹt/",
+    "meaning": "kalp",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 249,
+    "word": "brain",
+    "pronunciation": "/bɹˈeɪn/",
+    "meaning": "beyin",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 250,
+    "word": "blood",
+    "pronunciation": "/blˈʌd/",
+    "meaning": "kan",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 251,
+    "word": "skin",
+    "pronunciation": "/skˈɪn/",
+    "meaning": "cilt",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 252,
+    "word": "hair",
+    "pronunciation": "/hˈɛɹ/",
+    "meaning": "saç",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 253,
+    "word": "face",
+    "pronunciation": "/fˈeɪs/",
+    "meaning": "yüz",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 254,
+    "word": "hand",
+    "pronunciation": "/hˈænd/",
+    "meaning": "el",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 255,
+    "word": "finger",
+    "pronunciation": "/fˈɪŋɡɝ/",
+    "meaning": "parmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 256,
+    "word": "foot",
+    "pronunciation": "/fˈʊt/",
+    "meaning": "ayak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 257,
+    "word": "leg",
+    "pronunciation": "/lˈɛɡ/",
+    "meaning": "bacak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 258,
+    "word": "arm",
+    "pronunciation": "/ˈɑɹm/",
+    "meaning": "kol",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 259,
+    "word": "shoulder",
+    "pronunciation": "/ʃˈoʊldɝ/",
+    "meaning": "omuz",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 260,
+    "word": "back",
+    "pronunciation": "/bˈæk/",
+    "meaning": "sırt",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 261,
+    "word": "stomach",
+    "pronunciation": "/stˈʌmʌk/",
+    "meaning": "mide",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 262,
+    "word": "neck",
+    "pronunciation": "/nˈɛk/",
+    "meaning": "boyun",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 263,
+    "word": "eye",
+    "pronunciation": "/ˈaɪ/",
+    "meaning": "göz",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 264,
+    "word": "ear",
+    "pronunciation": "/ˈiɹ/",
+    "meaning": "kulak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 265,
+    "word": "nose",
+    "pronunciation": "/nˈoʊz/",
+    "meaning": "burun",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 266,
+    "word": "mouth",
+    "pronunciation": "/mˈaʊθ/",
+    "meaning": "ağız",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 267,
+    "word": "tooth",
+    "pronunciation": "/tˈuθ/",
+    "meaning": "diş",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 268,
+    "word": "smile",
+    "pronunciation": "/smˈaɪl/",
+    "meaning": "gülümseme",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 269,
+    "word": "laugh",
+    "pronunciation": "/lˈæf/",
+    "meaning": "gülmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 270,
+    "word": "cry",
+    "pronunciation": "/kɹˈaɪ/",
+    "meaning": "ağlamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 271,
+    "word": "shout",
+    "pronunciation": "/ʃˈaʊt/",
+    "meaning": "bağırmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 272,
+    "word": "whisper",
+    "pronunciation": "/wˈɪspɝ/",
+    "meaning": "fısıldamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 273,
+    "word": "remember",
+    "pronunciation": "/ɹɪmˈɛmbɝ/",
+    "meaning": "hatırlamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 274,
+    "word": "forget",
+    "pronunciation": "/fɝɡˈɛt/",
+    "meaning": "unutmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 275,
+    "word": "understand",
+    "pronunciation": "/ˌʌndɝstˈænd/",
+    "meaning": "anlamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 276,
+    "word": "explain",
+    "pronunciation": "/ɪksplˈeɪn/",
+    "meaning": "açıklamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 277,
+    "word": "describe",
+    "pronunciation": "/dɪskɹˈaɪb/",
+    "meaning": "tanımlamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 278,
+    "word": "compare",
+    "pronunciation": "/kʌmpˈɛɹ/",
+    "meaning": "karşılaştırmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 279,
+    "word": "choose",
+    "pronunciation": "/tʃˈuz/",
+    "meaning": "seçmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 280,
+    "word": "decide",
+    "pronunciation": "/dˌɪsˈaɪd/",
+    "meaning": "karar vermek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 281,
+    "word": "prepare",
+    "pronunciation": "/pɹipˈɛɹ/",
+    "meaning": "hazırlamak",
+    "example": "I need to prepare for the exam.",
+    "exampleTranslation": "Sınava hazırlanmam gerekiyor.",
+    "level": "A2"
+  },
+  {
+    "id": 282,
+    "word": "practice",
+    "pronunciation": "/pɹˈæktʌs/",
+    "meaning": "pratik yapmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 283,
+    "word": "improve",
+    "pronunciation": "/ˌɪmpɹˈuv/",
+    "meaning": "geliştirmek",
+    "example": "I want to improve my English.",
+    "exampleTranslation": "İngilizcemi geliştirmek istiyorum.",
+    "level": "A2"
+  },
+  {
+    "id": 284,
+    "word": "develop",
+    "pronunciation": "/dɪvˈɛlʌp/",
+    "meaning": "geliştirmek",
+    "example": "I develop mobile applications.",
+    "exampleTranslation": "Mobil uygulamalar geliştiriyorum.",
+    "level": "A2"
+  },
+  {
+    "id": 285,
+    "word": "create",
+    "pronunciation": "/kɹiˈeɪt/",
+    "meaning": "oluşturmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 286,
+    "word": "build",
+    "pronunciation": "/bˈɪld/",
+    "meaning": "inşa etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 287,
+    "word": "repair",
+    "pronunciation": "/ɹɪpˈɛɹ/",
+    "meaning": "onarmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 288,
+    "word": "clean",
+    "pronunciation": "/klˈin/",
+    "meaning": "temizlemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 289,
+    "word": "wash",
+    "pronunciation": "/wˈɑʃ/",
+    "meaning": "yıkamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 290,
+    "word": "carry",
+    "pronunciation": "/kˈæɹi/",
+    "meaning": "taşımak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 291,
+    "word": "borrow",
+    "pronunciation": "/bˈɑɹˌoʊ/",
+    "meaning": "ödünç almak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 292,
+    "word": "lend",
+    "pronunciation": "/lˈɛnd/",
+    "meaning": "ödünç vermek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 293,
+    "word": "share",
+    "pronunciation": "/ʃˈɛɹ/",
+    "meaning": "paylaşmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 294,
+    "word": "save",
+    "pronunciation": "/sˈeɪv/",
+    "meaning": "biriktirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 295,
+    "word": "spend",
+    "pronunciation": "/spˈɛnd/",
+    "meaning": "harcamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 296,
+    "word": "cost",
+    "pronunciation": "/kˈɑst/",
+    "meaning": "maliyet",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 297,
+    "word": "price",
+    "pronunciation": "/pɹˈaɪs/",
+    "meaning": "fiyat",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 298,
+    "word": "discount",
+    "pronunciation": "/dɪskˈaʊnt/",
+    "meaning": "indirim",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 299,
+    "word": "receipt",
+    "pronunciation": "/ɹɪsˈit/",
+    "meaning": "fiş",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 300,
+    "word": "cash",
+    "pronunciation": "/kˈæʃ/",
+    "meaning": "nakit",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "A2"
+  },
+  {
+    "id": 301,
+    "word": "achieve",
+    "pronunciation": "/ʌtʃˈiv/",
+    "meaning": "başarmak",
+    "example": "She worked hard to achieve her goal.",
+    "exampleTranslation": "Hedefine ulaşmak için çok çalıştı.",
+    "level": "B1"
+  },
+  {
+    "id": 302,
+    "word": "achievement",
+    "pronunciation": "/ʌtʃˈivmʌnt/",
+    "meaning": "başarı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 303,
+    "word": "ability",
+    "pronunciation": "/ʌbˈɪlʌtˌi/",
+    "meaning": "yetenek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 304,
+    "word": "absence",
+    "pronunciation": "/ˈæbsʌns/",
+    "meaning": "yokluk",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 305,
+    "word": "absolute",
+    "pronunciation": "/ˈæbsʌlˌut/",
+    "meaning": "mutlak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 306,
+    "word": "acceptance",
+    "pronunciation": "/æksˈɛptʌns/",
+    "meaning": "kabul",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 307,
+    "word": "access",
+    "pronunciation": "/ˈæksˌɛs/",
+    "meaning": "erişim",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 308,
+    "word": "accommodation",
+    "pronunciation": "/ʌkˌɑmʌdˈeɪʃʌn/",
+    "meaning": "konaklama",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 309,
+    "word": "accompany",
+    "pronunciation": "/ʌkˈʌmpʌni/",
+    "meaning": "eşlik etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 310,
+    "word": "accomplish",
+    "pronunciation": "/ʌkˈɑmplɪʃ/",
+    "meaning": "başarmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 311,
+    "word": "accurate",
+    "pronunciation": "/ˈækjɝʌt/",
+    "meaning": "doğru",
+    "example": "We need accurate information.",
+    "exampleTranslation": "Doğru bilgiye ihtiyacımız var.",
+    "level": "B1"
+  },
+  {
+    "id": 312,
+    "word": "accuracy",
+    "pronunciation": "/ˈækjɝʌsi/",
+    "meaning": "doğruluk",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 313,
+    "word": "adapt",
+    "pronunciation": "/ʌdˈæpt/",
+    "meaning": "uyum sağlamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 314,
+    "word": "addition",
+    "pronunciation": "/ʌdˈɪʃʌn/",
+    "meaning": "ekleme",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 315,
+    "word": "additional",
+    "pronunciation": "/ʌdˈɪʃʌnʌl/",
+    "meaning": "ek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 316,
+    "word": "adequate",
+    "pronunciation": "/ˈædʌkwʌt/",
+    "meaning": "yeterli",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 317,
+    "word": "adjust",
+    "pronunciation": "/ʌdʒˈʌst/",
+    "meaning": "ayarlamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 318,
+    "word": "admire",
+    "pronunciation": "/ædmˈaɪɹ/",
+    "meaning": "hayran olmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 319,
+    "word": "admit",
+    "pronunciation": "/ʌdmˈɪt/",
+    "meaning": "kabul etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 320,
+    "word": "advance",
+    "pronunciation": "/ʌdvˈæns/",
+    "meaning": "ilerleme",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 321,
+    "word": "advantage",
+    "pronunciation": "/ædvˈæntɪdʒ/",
+    "meaning": "avantaj",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 322,
+    "word": "advertise",
+    "pronunciation": "/ˈædvɝtˌaɪz/",
+    "meaning": "reklam yapmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 323,
+    "word": "advertisement",
+    "pronunciation": "/ædvˈɝtʌzmʌnt/",
+    "meaning": "reklam",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 324,
+    "word": "affect",
+    "pronunciation": "/ʌfˈɛkt/",
+    "meaning": "etkilemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 325,
+    "word": "afford",
+    "pronunciation": "/ʌfˈɔɹd/",
+    "meaning": "gücü yetmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 326,
+    "word": "agency",
+    "pronunciation": "/ˈeɪdʒʌnsi/",
+    "meaning": "kurum",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 327,
+    "word": "agreement",
+    "pronunciation": "/ʌɡɹˈimʌnt/",
+    "meaning": "anlaşma",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 328,
+    "word": "agriculture",
+    "pronunciation": "/ˈæɡɹɪkˌʌltʃɝ/",
+    "meaning": "tarım",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 329,
+    "word": "alternative",
+    "pronunciation": "/ɔltˈɝnʌtɪv/",
+    "meaning": "alternatif",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 330,
+    "word": "ambition",
+    "pronunciation": "/æmbˈɪʃʌn/",
+    "meaning": "hırs",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 331,
+    "word": "ambitious",
+    "pronunciation": "/æmbˈɪʃʌs/",
+    "meaning": "hırslı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 332,
+    "word": "analyse",
+    "pronunciation": "",
+    "meaning": "analiz etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 333,
+    "word": "analysis",
+    "pronunciation": "/ʌnˈælʌsʌs/",
+    "meaning": "analiz",
+    "example": "The analysis revealed a problem.",
+    "exampleTranslation": "Analiz bir sorunu ortaya çıkardı.",
+    "level": "B1"
+  },
+  {
+    "id": 334,
+    "word": "announce",
+    "pronunciation": "/ʌnˈaʊns/",
+    "meaning": "duyurmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 335,
+    "word": "announcement",
+    "pronunciation": "/ʌnˈaʊnsmʌnt/",
+    "meaning": "duyuru",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 336,
+    "word": "annual",
+    "pronunciation": "/ˈænjuʌl/",
+    "meaning": "yıllık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 337,
+    "word": "anxiety",
+    "pronunciation": "/æŋzˈaɪʌti/",
+    "meaning": "kaygı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 338,
+    "word": "anxious",
+    "pronunciation": "/ˈæŋkʃʌs/",
+    "meaning": "kaygılı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 339,
+    "word": "apologize",
+    "pronunciation": "/ʌpˈɑlʌdʒˌaɪz/",
+    "meaning": "özür dilemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 340,
+    "word": "apology",
+    "pronunciation": "/ʌpˈɑlʌdʒˌi/",
+    "meaning": "özür",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 341,
+    "word": "appearance",
+    "pronunciation": "/ʌpˈɪɹʌns/",
+    "meaning": "görünüm",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 342,
+    "word": "application",
+    "pronunciation": "/ˌæplʌkˈeɪʃʌn/",
+    "meaning": "uygulama",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 343,
+    "word": "apply",
+    "pronunciation": "/ʌplˈaɪ/",
+    "meaning": "başvurmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 344,
+    "word": "appreciate",
+    "pronunciation": "/ʌpɹˈiʃiˌeɪt/",
+    "meaning": "takdir etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 345,
+    "word": "approach",
+    "pronunciation": "/ʌpɹˈoʊtʃ/",
+    "meaning": "yaklaşım",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 346,
+    "word": "appropriate",
+    "pronunciation": "/ʌpɹˈoʊpɹiʌt/",
+    "meaning": "uygun",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 347,
+    "word": "approval",
+    "pronunciation": "/ʌpɹˈuvʌl/",
+    "meaning": "onay",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 348,
+    "word": "approve",
+    "pronunciation": "/ʌpɹˈuv/",
+    "meaning": "onaylamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 349,
+    "word": "argument",
+    "pronunciation": "/ˈɑɹɡjʌmʌnt/",
+    "meaning": "tartışma",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 350,
+    "word": "arrange",
+    "pronunciation": "/ɝˈeɪndʒ/",
+    "meaning": "düzenlemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 351,
+    "word": "arrangement",
+    "pronunciation": "/ɝˈeɪndʒmʌnt/",
+    "meaning": "düzenleme",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 352,
+    "word": "arrival",
+    "pronunciation": "/ɝˈaɪvʌl/",
+    "meaning": "varış",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 353,
+    "word": "assess",
+    "pronunciation": "/ʌsˈɛs/",
+    "meaning": "değerlendirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 354,
+    "word": "assessment",
+    "pronunciation": "/ʌsˈɛsmʌnt/",
+    "meaning": "değerlendirme",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 355,
+    "word": "assign",
+    "pronunciation": "/ʌsˈaɪn/",
+    "meaning": "atamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 356,
+    "word": "assignment",
+    "pronunciation": "/ʌsˈaɪnmʌnt/",
+    "meaning": "görev",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 357,
+    "word": "assist",
+    "pronunciation": "/ʌsˈɪst/",
+    "meaning": "yardım etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 358,
+    "word": "assistance",
+    "pronunciation": "/ʌsˈɪstʌns/",
+    "meaning": "yardım",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 359,
+    "word": "associate",
+    "pronunciation": "/ʌsˈoʊsiʌt/",
+    "meaning": "ilişkilendirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 360,
+    "word": "association",
+    "pronunciation": "/ʌsˌoʊsiˈeɪʃʌn/",
+    "meaning": "dernek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 361,
+    "word": "assume",
+    "pronunciation": "/ʌsˈum/",
+    "meaning": "varsaymak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 362,
+    "word": "assumption",
+    "pronunciation": "/ʌsˈʌmpʃʌn/",
+    "meaning": "varsayım",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 363,
+    "word": "atmosphere",
+    "pronunciation": "/ˈætmʌsfˌɪɹ/",
+    "meaning": "atmosfer",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 364,
+    "word": "attach",
+    "pronunciation": "/ʌtˈætʃ/",
+    "meaning": "eklemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 365,
+    "word": "attempt",
+    "pronunciation": "/ʌtˈɛmpt/",
+    "meaning": "girişim",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 366,
+    "word": "attend",
+    "pronunciation": "/ʌtˈɛnd/",
+    "meaning": "katılmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 367,
+    "word": "attention",
+    "pronunciation": "/ʌtˈɛnʃʌn/",
+    "meaning": "dikkat",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 368,
+    "word": "attitude",
+    "pronunciation": "/ˈætʌtˌud/",
+    "meaning": "tutum",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 369,
+    "word": "attract",
+    "pronunciation": "/ʌtɹˈækt/",
+    "meaning": "çekmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 370,
+    "word": "attraction",
+    "pronunciation": "/ʌtɹˈækʃʌn/",
+    "meaning": "çekicilik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 371,
+    "word": "audience",
+    "pronunciation": "/ˈɑdiʌns/",
+    "meaning": "izleyici",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 372,
+    "word": "authority",
+    "pronunciation": "/ʌθˈɔɹʌti/",
+    "meaning": "yetki",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 373,
+    "word": "available",
+    "pronunciation": "/ʌvˈeɪlʌbʌl/",
+    "meaning": "mevcut",
+    "example": "The information is available online.",
+    "exampleTranslation": "Bilgilere çevrim içi ulaşılabilir.",
+    "level": "B1"
+  },
+  {
+    "id": 374,
+    "word": "average",
+    "pronunciation": "/ˈævɝɪdʒ/",
+    "meaning": "ortalama",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 375,
+    "word": "avoid",
+    "pronunciation": "/ʌvˈɔɪd/",
+    "meaning": "kaçınmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 376,
+    "word": "aware",
+    "pronunciation": "/ʌwˈɛɹ/",
+    "meaning": "farkında",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 377,
+    "word": "awareness",
+    "pronunciation": "/ʌwˈɛɹnʌs/",
+    "meaning": "farkındalık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 378,
+    "word": "background",
+    "pronunciation": "/bˈækɡɹˌaʊnd/",
+    "meaning": "arka plan",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 379,
+    "word": "balance",
+    "pronunciation": "/bˈælʌns/",
+    "meaning": "denge",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 380,
+    "word": "barrier",
+    "pronunciation": "/bˈæɹiɝ/",
+    "meaning": "engel",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 381,
+    "word": "basic",
+    "pronunciation": "/bˈeɪsɪk/",
+    "meaning": "temel",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 382,
+    "word": "basis",
+    "pronunciation": "/bˈeɪsʌs/",
+    "meaning": "dayanak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 383,
+    "word": "behaviour",
+    "pronunciation": "/bɪhˈeɪvjɝ/",
+    "meaning": "davranış",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 384,
+    "word": "belief",
+    "pronunciation": "/bɪlˈif/",
+    "meaning": "inanç",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 385,
+    "word": "belong",
+    "pronunciation": "/bɪlˈɔŋ/",
+    "meaning": "ait olmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 386,
+    "word": "benefit",
+    "pronunciation": "/bˈɛnʌfɪt/",
+    "meaning": "fayda",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 387,
+    "word": "beyond",
+    "pronunciation": "/bɪˈɑnd/",
+    "meaning": "ötesinde",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 388,
+    "word": "blame",
+    "pronunciation": "/blˈeɪm/",
+    "meaning": "suçlamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 389,
+    "word": "boundary",
+    "pronunciation": "/bˈaʊndɝi/",
+    "meaning": "sınır",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 390,
+    "word": "budget",
+    "pronunciation": "/bˈʌdʒɪt/",
+    "meaning": "bütçe",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 391,
+    "word": "campaign",
+    "pronunciation": "/kæmpˈeɪn/",
+    "meaning": "kampanya",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 392,
+    "word": "candidate",
+    "pronunciation": "/kˈændʌdeɪt/",
+    "meaning": "aday",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 393,
+    "word": "capacity",
+    "pronunciation": "/kʌpˈæsʌti/",
+    "meaning": "kapasite",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 394,
+    "word": "career",
+    "pronunciation": "/kɝˈɪɹ/",
+    "meaning": "kariyer",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 395,
+    "word": "category",
+    "pronunciation": "/kˈætʌɡˌɔɹi/",
+    "meaning": "kategori",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 396,
+    "word": "cause",
+    "pronunciation": "/kˈɑz/",
+    "meaning": "neden olmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 397,
+    "word": "challenge",
+    "pronunciation": "/tʃˈælʌndʒ/",
+    "meaning": "zorluk",
+    "example": "This project is a real challenge.",
+    "exampleTranslation": "Bu proje gerçek bir zorluk.",
+    "level": "B1"
+  },
+  {
+    "id": 398,
+    "word": "challenging",
+    "pronunciation": "/tʃˈælʌndʒɪŋ/",
+    "meaning": "zorlayıcı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 399,
+    "word": "character",
+    "pronunciation": "/kˈɛɹɪktɝ/",
+    "meaning": "karakter",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 400,
+    "word": "characteristic",
+    "pronunciation": "/kˌɛɹʌktɝˈɪstɪk/",
+    "meaning": "özellik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 401,
+    "word": "charity",
+    "pronunciation": "/tʃˈɛɹɪti/",
+    "meaning": "hayır kurumu",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 402,
+    "word": "circumstance",
+    "pronunciation": "/sˈɝkʌmstˌæns/",
+    "meaning": "koşul",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 403,
+    "word": "citizen",
+    "pronunciation": "/sˈɪtʌzʌn/",
+    "meaning": "vatandaş",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 404,
+    "word": "claim",
+    "pronunciation": "/klˈeɪm/",
+    "meaning": "iddia etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 405,
+    "word": "climate",
+    "pronunciation": "/klˈaɪmʌt/",
+    "meaning": "iklim",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 406,
+    "word": "colleague",
+    "pronunciation": "/kˈɑliɡ/",
+    "meaning": "iş arkadaşı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 407,
+    "word": "combine",
+    "pronunciation": "/kˈɑmbaɪn/",
+    "meaning": "birleştirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 408,
+    "word": "combination",
+    "pronunciation": "/kˌɑmbʌnˈeɪʃʌn/",
+    "meaning": "birleşim",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 409,
+    "word": "comfortable",
+    "pronunciation": "/kˈʌmfɝtʌbʌl/",
+    "meaning": "rahat",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 410,
+    "word": "commercial",
+    "pronunciation": "/kʌmˈɝʃʌl/",
+    "meaning": "ticari",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 411,
+    "word": "commit",
+    "pronunciation": "/kʌmˈɪt/",
+    "meaning": "taahhüt etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 412,
+    "word": "commitment",
+    "pronunciation": "/kʌmˈɪtmʌnt/",
+    "meaning": "bağlılık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 413,
+    "word": "committee",
+    "pronunciation": "/kʌmˈɪti/",
+    "meaning": "komite",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 414,
+    "word": "communicate",
+    "pronunciation": "/kʌmjˈunʌkˌeɪt/",
+    "meaning": "iletişim kurmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 415,
+    "word": "communication",
+    "pronunciation": "/kʌmjˌunʌkˈeɪʃʌn/",
+    "meaning": "iletişim",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 416,
+    "word": "community",
+    "pronunciation": "/kʌmjˈunʌti/",
+    "meaning": "topluluk",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 417,
+    "word": "competition",
+    "pronunciation": "/kˌɑmpʌtˈɪʃʌn/",
+    "meaning": "rekabet",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 418,
+    "word": "competitive",
+    "pronunciation": "/kʌmpˈɛtʌtɪv/",
+    "meaning": "rekabetçi",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 419,
+    "word": "complain",
+    "pronunciation": "/kʌmplˈeɪn/",
+    "meaning": "şikâyet etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 420,
+    "word": "complaint",
+    "pronunciation": "/kʌmplˈeɪnt/",
+    "meaning": "şikâyet",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 421,
+    "word": "complex",
+    "pronunciation": "/kˈɑmplɛks/",
+    "meaning": "karmaşık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 422,
+    "word": "complexity",
+    "pronunciation": "/kʌmplˈɛksʌti/",
+    "meaning": "karmaşıklık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 423,
+    "word": "component",
+    "pronunciation": "/kʌmpˈoʊnʌnt/",
+    "meaning": "bileşen",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 424,
+    "word": "concentrate",
+    "pronunciation": "/kˈɑnsʌntɹˌeɪt/",
+    "meaning": "odaklanmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 425,
+    "word": "concentration",
+    "pronunciation": "/kˌɑnsʌntɹˈeɪʃʌn/",
+    "meaning": "odaklanma",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 426,
+    "word": "concept",
+    "pronunciation": "/kˈɑnsɛpt/",
+    "meaning": "kavram",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 427,
+    "word": "concern",
+    "pronunciation": "/kʌnsˈɝn/",
+    "meaning": "endişe",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 428,
+    "word": "concerned",
+    "pronunciation": "/kʌnsˈɝnd/",
+    "meaning": "endişeli",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 429,
+    "word": "conclude",
+    "pronunciation": "/kʌnklˈud/",
+    "meaning": "sonuçlandırmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 430,
+    "word": "conclusion",
+    "pronunciation": "/kʌnklˈuʒʌn/",
+    "meaning": "sonuç",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 431,
+    "word": "condition",
+    "pronunciation": "/kʌndˈɪʃʌn/",
+    "meaning": "koşul",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 432,
+    "word": "conduct",
+    "pronunciation": "/kˈɑndʌkt/",
+    "meaning": "yürütmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 433,
+    "word": "conference",
+    "pronunciation": "/kˈɑnfɝʌns/",
+    "meaning": "konferans",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 434,
+    "word": "confidence",
+    "pronunciation": "/kˈɑnfʌdʌns/",
+    "meaning": "özgüven",
+    "example": "Practice can improve your confidence.",
+    "exampleTranslation": "Pratik yapmak özgüvenini artırabilir.",
+    "level": "B1"
+  },
+  {
+    "id": 435,
+    "word": "confident",
+    "pronunciation": "/kˈɑnfʌdʌnt/",
+    "meaning": "kendine güvenen",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 436,
+    "word": "confirm",
+    "pronunciation": "/kʌnfˈɝm/",
+    "meaning": "doğrulamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 437,
+    "word": "conflict",
+    "pronunciation": "/kˈɑnflɪkt/",
+    "meaning": "çatışma",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 438,
+    "word": "confuse",
+    "pronunciation": "/kʌnfjˈuz/",
+    "meaning": "kafasını karıştırmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 439,
+    "word": "confusion",
+    "pronunciation": "/kʌnfjˈuʒʌn/",
+    "meaning": "karışıklık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 440,
+    "word": "connect",
+    "pronunciation": "/kʌnˈɛkt/",
+    "meaning": "bağlamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 441,
+    "word": "connection",
+    "pronunciation": "/kʌnˈɛkʃʌn/",
+    "meaning": "bağlantı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 442,
+    "word": "consequence",
+    "pronunciation": "/kˈɑnsʌkwʌns/",
+    "meaning": "sonuç",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 443,
+    "word": "consider",
+    "pronunciation": "/kʌnsˈɪdɝ/",
+    "meaning": "düşünmek",
+    "example": "We should consider another option.",
+    "exampleTranslation": "Başka bir seçeneği değerlendirmeliyiz.",
+    "level": "B1"
+  },
+  {
+    "id": 444,
+    "word": "consideration",
+    "pronunciation": "/kʌnsˌɪdɝˈeɪʃʌn/",
+    "meaning": "değerlendirme",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 445,
+    "word": "consist",
+    "pronunciation": "/kʌnsˈɪst/",
+    "meaning": "oluşmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 446,
+    "word": "constant",
+    "pronunciation": "/kˈɑnstʌnt/",
+    "meaning": "sabit",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 447,
+    "word": "construct",
+    "pronunciation": "/kʌnstɹˈʌkt/",
+    "meaning": "inşa etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 448,
+    "word": "construction",
+    "pronunciation": "/kʌnstɹˈʌkʃʌn/",
+    "meaning": "inşaat",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 449,
+    "word": "contact",
+    "pronunciation": "/kˈɑntˌækt/",
+    "meaning": "iletişim",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 450,
+    "word": "contain",
+    "pronunciation": "/kʌntˈeɪn/",
+    "meaning": "içermek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 451,
+    "word": "content",
+    "pronunciation": "/kˈɑntɛnt/",
+    "meaning": "içerik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 452,
+    "word": "context",
+    "pronunciation": "/kˈɑntɛkst/",
+    "meaning": "bağlam",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 453,
+    "word": "continue",
+    "pronunciation": "/kʌntˈɪnju/",
+    "meaning": "devam etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 454,
+    "word": "contribute",
+    "pronunciation": "/kʌntɹˈɪbjut/",
+    "meaning": "katkıda bulunmak",
+    "example": "Everyone can contribute to the project.",
+    "exampleTranslation": "Herkes projeye katkıda bulunabilir.",
+    "level": "B1"
+  },
+  {
+    "id": 455,
+    "word": "contribution",
+    "pronunciation": "/kˌɑntɹʌbjˈuʃʌn/",
+    "meaning": "katkı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 456,
+    "word": "control",
+    "pronunciation": "/kʌntɹˈoʊl/",
+    "meaning": "kontrol",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 457,
+    "word": "convenient",
+    "pronunciation": "/kʌnvˈinjʌnt/",
+    "meaning": "uygun",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 458,
+    "word": "convince",
+    "pronunciation": "/kʌnvˈɪns/",
+    "meaning": "ikna etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 459,
+    "word": "cooperate",
+    "pronunciation": "/koʊˈɑpɝˌeɪt/",
+    "meaning": "iş birliği yapmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 460,
+    "word": "cooperation",
+    "pronunciation": "/koʊˌɑpɝˈeɪʃʌn/",
+    "meaning": "iş birliği",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 461,
+    "word": "cope",
+    "pronunciation": "/kˈoʊp/",
+    "meaning": "başa çıkmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 462,
+    "word": "correct",
+    "pronunciation": "/kɝˈɛkt/",
+    "meaning": "düzeltmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 463,
+    "word": "costly",
+    "pronunciation": "/kˈɑstli/",
+    "meaning": "masraflı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 464,
+    "word": "creative",
+    "pronunciation": "/kɹiˈeɪtɪv/",
+    "meaning": "yaratıcı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 465,
+    "word": "creativity",
+    "pronunciation": "/kɹˌieɪtˈɪvʌti/",
+    "meaning": "yaratıcılık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 466,
+    "word": "credit",
+    "pronunciation": "/kɹˈɛdʌt/",
+    "meaning": "kredi",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 467,
+    "word": "crime",
+    "pronunciation": "/kɹˈaɪm/",
+    "meaning": "suç",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 468,
+    "word": "criminal",
+    "pronunciation": "/kɹˈɪmʌnʌl/",
+    "meaning": "suçlu",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 469,
+    "word": "critical",
+    "pronunciation": "/kɹˈɪtɪkʌl/",
+    "meaning": "kritik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 470,
+    "word": "criticism",
+    "pronunciation": "/kɹˈɪtɪsˌɪzʌm/",
+    "meaning": "eleştiri",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 471,
+    "word": "criticize",
+    "pronunciation": "/kɹˈɪtɪsˌaɪz/",
+    "meaning": "eleştirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 472,
+    "word": "culture",
+    "pronunciation": "/kˈʌltʃɝ/",
+    "meaning": "kültür",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 473,
+    "word": "cultural",
+    "pronunciation": "/kˈʌltʃɝʌl/",
+    "meaning": "kültürel",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 474,
+    "word": "curious",
+    "pronunciation": "/kjˈʊɹiʌs/",
+    "meaning": "meraklı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 475,
+    "word": "curiosity",
+    "pronunciation": "/kjˌʊɹiˈɑsʌti/",
+    "meaning": "merak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 476,
+    "word": "current",
+    "pronunciation": "/kˈɝʌnt/",
+    "meaning": "güncel",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 477,
+    "word": "currently",
+    "pronunciation": "/kˈɝʌntli/",
+    "meaning": "şu anda",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 478,
+    "word": "damage",
+    "pronunciation": "/dˈæmʌdʒ/",
+    "meaning": "hasar",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 479,
+    "word": "danger",
+    "pronunciation": "/dˈeɪndʒɝ/",
+    "meaning": "tehlike",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 480,
+    "word": "dangerous",
+    "pronunciation": "/dˈeɪndʒɝʌs/",
+    "meaning": "tehlikeli",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 481,
+    "word": "debate",
+    "pronunciation": "/dʌbˈeɪt/",
+    "meaning": "münazara",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 482,
+    "word": "debt",
+    "pronunciation": "/dˈɛt/",
+    "meaning": "borç",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 483,
+    "word": "decade",
+    "pronunciation": "/dɛkˈeɪd/",
+    "meaning": "on yıl",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 484,
+    "word": "decline",
+    "pronunciation": "/dɪklˈaɪn/",
+    "meaning": "azalmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 485,
+    "word": "decorate",
+    "pronunciation": "/dˈɛkɝˌeɪt/",
+    "meaning": "süslemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 486,
+    "word": "decoration",
+    "pronunciation": "/dˌɛkɝˈeɪʃʌn/",
+    "meaning": "dekorasyon",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 487,
+    "word": "decrease",
+    "pronunciation": "/dɪkɹˈis/",
+    "meaning": "azalma",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 488,
+    "word": "dedicate",
+    "pronunciation": "/dˈɛdʌkˌeɪt/",
+    "meaning": "adamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 489,
+    "word": "defeat",
+    "pronunciation": "/dɪfˈit/",
+    "meaning": "yenilgi",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 490,
+    "word": "defend",
+    "pronunciation": "/dɪfˈɛnd/",
+    "meaning": "savunmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 491,
+    "word": "defence",
+    "pronunciation": "/dɪfˈɛns/",
+    "meaning": "savunma",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 492,
+    "word": "define",
+    "pronunciation": "/dɪfˈaɪn/",
+    "meaning": "tanımlamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 493,
+    "word": "definition",
+    "pronunciation": "/dˌɛfʌnˈɪʃʌn/",
+    "meaning": "tanım",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 494,
+    "word": "degree",
+    "pronunciation": "/dɪɡɹˈi/",
+    "meaning": "derece",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 495,
+    "word": "delay",
+    "pronunciation": "/dɪlˈeɪ/",
+    "meaning": "gecikme",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 496,
+    "word": "deliberate",
+    "pronunciation": "/dɪlˈɪbɝʌt/",
+    "meaning": "kasıtlı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 497,
+    "word": "demand",
+    "pronunciation": "/dɪmˈænd/",
+    "meaning": "talep",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 498,
+    "word": "demonstrate",
+    "pronunciation": "/dˈɛmʌnstɹˌeɪt/",
+    "meaning": "göstermek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 499,
+    "word": "deny",
+    "pronunciation": "/dɪnˈaɪ/",
+    "meaning": "inkâr etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 500,
+    "word": "department",
+    "pronunciation": "/dɪpˈɑɹtmʌnt/",
+    "meaning": "bölüm",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 501,
+    "word": "depend",
+    "pronunciation": "/dɪpˈɛnd/",
+    "meaning": "bağlı olmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 502,
+    "word": "dependent",
+    "pronunciation": "/dɪpˈɛndʌnt/",
+    "meaning": "bağımlı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 503,
+    "word": "departure",
+    "pronunciation": "/dɪpˈɑɹtʃɝ/",
+    "meaning": "ayrılış",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 504,
+    "word": "deserve",
+    "pronunciation": "/dɪzˈɝv/",
+    "meaning": "hak etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 505,
+    "word": "design",
+    "pronunciation": "/dɪzˈaɪn/",
+    "meaning": "tasarım",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 506,
+    "word": "desire",
+    "pronunciation": "/dɪzˈaɪɝ/",
+    "meaning": "arzu",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 507,
+    "word": "despite",
+    "pronunciation": "/dɪspˈaɪt/",
+    "meaning": "rağmen",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 508,
+    "word": "destination",
+    "pronunciation": "/dˌɛstʌnˈeɪʃʌn/",
+    "meaning": "varış noktası",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 509,
+    "word": "destroy",
+    "pronunciation": "/dɪstɹˈɔɪ/",
+    "meaning": "yok etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 510,
+    "word": "detail",
+    "pronunciation": "/dɪtˈeɪl/",
+    "meaning": "ayrıntı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 511,
+    "word": "detailed",
+    "pronunciation": "/dɪtˈeɪld/",
+    "meaning": "ayrıntılı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 512,
+    "word": "detect",
+    "pronunciation": "/dɪtˈɛkt/",
+    "meaning": "tespit etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 513,
+    "word": "determine",
+    "pronunciation": "/dʌtˈɝmʌn/",
+    "meaning": "belirlemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 514,
+    "word": "device",
+    "pronunciation": "/dɪvˈaɪs/",
+    "meaning": "cihaz",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 515,
+    "word": "devote",
+    "pronunciation": "/dɪvˈoʊt/",
+    "meaning": "adamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 516,
+    "word": "difference",
+    "pronunciation": "/dˈɪfɝʌns/",
+    "meaning": "fark",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 517,
+    "word": "different",
+    "pronunciation": "/dˈɪfɝʌnt/",
+    "meaning": "farklı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 518,
+    "word": "difficulty",
+    "pronunciation": "/dˈɪfʌkʌlti/",
+    "meaning": "güçlük",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 519,
+    "word": "digital",
+    "pronunciation": "/dˈɪdʒʌtʌl/",
+    "meaning": "dijital",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 520,
+    "word": "direct",
+    "pronunciation": "/dɝˈɛkt/",
+    "meaning": "doğrudan",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 521,
+    "word": "disadvantage",
+    "pronunciation": "/dˌɪsʌdvˈæntɪdʒ/",
+    "meaning": "dezavantaj",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 522,
+    "word": "disagree",
+    "pronunciation": "/dɪsʌɡɹˈi/",
+    "meaning": "katılmamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 523,
+    "word": "disappear",
+    "pronunciation": "/dˌɪsʌpˈɪɹ/",
+    "meaning": "kaybolmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 524,
+    "word": "disappoint",
+    "pronunciation": "/dˌɪsʌpˈɔɪnt/",
+    "meaning": "hayal kırıklığına uğratmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 525,
+    "word": "disappointment",
+    "pronunciation": "/dˌɪsʌpˈɔɪntmʌnt/",
+    "meaning": "hayal kırıklığı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 526,
+    "word": "disaster",
+    "pronunciation": "/dɪzˈæstɝ/",
+    "meaning": "felaket",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 527,
+    "word": "discover",
+    "pronunciation": "/dɪskˈʌvɝ/",
+    "meaning": "keşfetmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 528,
+    "word": "discovery",
+    "pronunciation": "/dɪskˈʌvɝi/",
+    "meaning": "keşif",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 529,
+    "word": "discuss",
+    "pronunciation": "/dɪskˈʌs/",
+    "meaning": "tartışmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 530,
+    "word": "disease",
+    "pronunciation": "/dɪzˈiz/",
+    "meaning": "hastalık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 531,
+    "word": "display",
+    "pronunciation": "/dɪsplˈeɪ/",
+    "meaning": "görüntülemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 532,
+    "word": "distribute",
+    "pronunciation": "/dɪstɹˈɪbjut/",
+    "meaning": "dağıtmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 533,
+    "word": "distribution",
+    "pronunciation": "/dˌɪstɹʌbjˈuʃʌn/",
+    "meaning": "dağıtım",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 534,
+    "word": "divide",
+    "pronunciation": "/dɪvˈaɪd/",
+    "meaning": "bölmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 535,
+    "word": "division",
+    "pronunciation": "/dɪvˈɪʒʌn/",
+    "meaning": "bölüm",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 536,
+    "word": "document",
+    "pronunciation": "/dˈɑkjʌmɛnt/",
+    "meaning": "belge",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 537,
+    "word": "domestic",
+    "pronunciation": "/dʌmˈɛstɪk/",
+    "meaning": "yerel",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 538,
+    "word": "donate",
+    "pronunciation": "/dˈoʊnˌeɪt/",
+    "meaning": "bağışlamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 539,
+    "word": "donation",
+    "pronunciation": "/doʊnˈeɪʃʌn/",
+    "meaning": "bağış",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 540,
+    "word": "doubt",
+    "pronunciation": "/dˈaʊt/",
+    "meaning": "şüphe",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 541,
+    "word": "dramatic",
+    "pronunciation": "/dɹʌmˈætɪk/",
+    "meaning": "çarpıcı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 542,
+    "word": "duration",
+    "pronunciation": "/dˈʊɹˈeɪʃʌn/",
+    "meaning": "süre",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 543,
+    "word": "duty",
+    "pronunciation": "/dˈuti/",
+    "meaning": "görev",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 544,
+    "word": "earn",
+    "pronunciation": "/ˈɝn/",
+    "meaning": "kazanmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 545,
+    "word": "economic",
+    "pronunciation": "/ˌɛkʌnˈɑmɪk/",
+    "meaning": "ekonomik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 546,
+    "word": "economy",
+    "pronunciation": "/ɪkˈɑnʌmi/",
+    "meaning": "ekonomi",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 547,
+    "word": "educate",
+    "pronunciation": "/ˈɛdʒʌkˌeɪt/",
+    "meaning": "eğitmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 548,
+    "word": "education",
+    "pronunciation": "/ˌɛdʒʌkˈeɪʃʌn/",
+    "meaning": "eğitim",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 549,
+    "word": "effective",
+    "pronunciation": "/ɪfˈɛktɪv/",
+    "meaning": "etkili",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 550,
+    "word": "effectiveness",
+    "pronunciation": "/ɪfˈɛktɪvnʌs/",
+    "meaning": "etkililik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 551,
+    "word": "efficient",
+    "pronunciation": "/ɪfˈɪʃʌnt/",
+    "meaning": "verimli",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 552,
+    "word": "efficiency",
+    "pronunciation": "/ɪfˈɪʃʌnsi/",
+    "meaning": "verimlilik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 553,
+    "word": "effort",
+    "pronunciation": "/ˈɛfɝt/",
+    "meaning": "çaba",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 554,
+    "word": "elderly",
+    "pronunciation": "/ˈɛldɝli/",
+    "meaning": "yaşlı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 555,
+    "word": "elect",
+    "pronunciation": "/ɪlˈɛkt/",
+    "meaning": "seçmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 556,
+    "word": "election",
+    "pronunciation": "/ɪlˈɛkʃʌn/",
+    "meaning": "seçim",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 557,
+    "word": "electric",
+    "pronunciation": "/ɪlˈɛktɹɪk/",
+    "meaning": "elektrikli",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 558,
+    "word": "electronic",
+    "pronunciation": "/ˌɪlˌɛktɹˈɑnɪk/",
+    "meaning": "elektronik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 559,
+    "word": "emergency",
+    "pronunciation": "/ɪmˈɝdʒʌnsi/",
+    "meaning": "acil durum",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 560,
+    "word": "emotion",
+    "pronunciation": "/ɪmˈoʊʃʌn/",
+    "meaning": "duygu",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 561,
+    "word": "emotional",
+    "pronunciation": "/ɪmˈoʊʃʌnʌl/",
+    "meaning": "duygusal",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 562,
+    "word": "emphasis",
+    "pronunciation": "/ˈɛmfʌsʌs/",
+    "meaning": "vurgu",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 563,
+    "word": "emphasize",
+    "pronunciation": "/ˈɛmfʌsˌaɪz/",
+    "meaning": "vurgulamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 564,
+    "word": "employ",
+    "pronunciation": "/ɛmplˈɔɪ/",
+    "meaning": "işe almak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 565,
+    "word": "employee",
+    "pronunciation": "/ɛmplˈɔɪi/",
+    "meaning": "çalışan",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 566,
+    "word": "employer",
+    "pronunciation": "/ɛmplˈɔɪɝ/",
+    "meaning": "işveren",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 567,
+    "word": "employment",
+    "pronunciation": "/ɛmplˈɔɪmʌnt/",
+    "meaning": "istihdam",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 568,
+    "word": "enable",
+    "pronunciation": "/ɛnˈeɪbʌl/",
+    "meaning": "olanak sağlamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 569,
+    "word": "encourage",
+    "pronunciation": "/ɛnkˈɝɪdʒ/",
+    "meaning": "cesaretlendirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 570,
+    "word": "encouragement",
+    "pronunciation": "/ɛnkˈɝɪdʒmʌnt/",
+    "meaning": "teşvik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 571,
+    "word": "endure",
+    "pronunciation": "/ɛndjˈʊɹ/",
+    "meaning": "dayanmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 572,
+    "word": "engage",
+    "pronunciation": "/ɛnɡˈeɪdʒ/",
+    "meaning": "katılmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 573,
+    "word": "engagement",
+    "pronunciation": "/ɛnɡˈeɪdʒmʌnt/",
+    "meaning": "katılım",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 574,
+    "word": "enhance",
+    "pronunciation": "/ɛnhˈæns/",
+    "meaning": "geliştirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 575,
+    "word": "enjoyable",
+    "pronunciation": "/ˌɛndʒˈɔɪʌbʌl/",
+    "meaning": "keyifli",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 576,
+    "word": "enormous",
+    "pronunciation": "/ɪnˈɔɹmʌs/",
+    "meaning": "muazzam",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 577,
+    "word": "ensure",
+    "pronunciation": "/ɛnʃˈʊɹ/",
+    "meaning": "sağlamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 578,
+    "word": "environment",
+    "pronunciation": "/ɪnvˈaɪɹʌnmʌnt/",
+    "meaning": "çevre",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 579,
+    "word": "environmental",
+    "pronunciation": "/ɪnvˌaɪɹʌnmˈɛntʌl/",
+    "meaning": "çevresel",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 580,
+    "word": "equal",
+    "pronunciation": "/ˈikwʌl/",
+    "meaning": "eşit",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 581,
+    "word": "equality",
+    "pronunciation": "/ɪkwˈɑlʌti/",
+    "meaning": "eşitlik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 582,
+    "word": "equipment",
+    "pronunciation": "/ɪkwˈɪpmʌnt/",
+    "meaning": "ekipman",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 583,
+    "word": "error",
+    "pronunciation": "/ˈɛɹɝ/",
+    "meaning": "hata",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 584,
+    "word": "essential",
+    "pronunciation": "/ɛsˈɛnʃʌl/",
+    "meaning": "gerekli",
+    "example": "Sleep is essential for good health.",
+    "exampleTranslation": "Uyku, sağlıklı olmak için gereklidir.",
+    "level": "B1"
+  },
+  {
+    "id": 585,
+    "word": "establish",
+    "pronunciation": "/ɪstˈæblɪʃ/",
+    "meaning": "kurmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 586,
+    "word": "estimate",
+    "pronunciation": "/ˈɛstʌmʌt/",
+    "meaning": "tahmin etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 587,
+    "word": "evaluate",
+    "pronunciation": "/ɪvˈæljuˌeɪt/",
+    "meaning": "değerlendirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 588,
+    "word": "evaluation",
+    "pronunciation": "/ɪvˌæljuˈeɪʃʌn/",
+    "meaning": "değerlendirme",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 589,
+    "word": "eventually",
+    "pronunciation": "/ɪvˈɛntʃʌwʌli/",
+    "meaning": "sonunda",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 590,
+    "word": "evidence",
+    "pronunciation": "/ˈɛvʌdʌns/",
+    "meaning": "kanıt",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 591,
+    "word": "examine",
+    "pronunciation": "/ɪɡzˈæmɪn/",
+    "meaning": "incelemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 592,
+    "word": "exception",
+    "pronunciation": "/ɪksˈɛpʃʌn/",
+    "meaning": "istisna",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 593,
+    "word": "exchange",
+    "pronunciation": "/ɪkstʃˈeɪndʒ/",
+    "meaning": "değişim",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 594,
+    "word": "excuse",
+    "pronunciation": "/ɪkskjˈus/",
+    "meaning": "mazeret",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 595,
+    "word": "exist",
+    "pronunciation": "/ɪɡzˈɪst/",
+    "meaning": "var olmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 596,
+    "word": "existence",
+    "pronunciation": "/ɛɡzˈɪstʌns/",
+    "meaning": "varlık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 597,
+    "word": "expand",
+    "pronunciation": "/ɪkspˈænd/",
+    "meaning": "genişletmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 598,
+    "word": "expansion",
+    "pronunciation": "/ɪkspˈænʃʌn/",
+    "meaning": "genişleme",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 599,
+    "word": "expect",
+    "pronunciation": "/ɪkspˈɛkt/",
+    "meaning": "beklemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 600,
+    "word": "expectation",
+    "pronunciation": "/ˌɛkspɛktˈeɪʃʌn/",
+    "meaning": "beklenti",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B1"
+  },
+  {
+    "id": 601,
+    "word": "abstract",
+    "pronunciation": "/æbstɹˈækt/",
+    "meaning": "soyut",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 602,
+    "word": "abundance",
+    "pronunciation": "/ʌbˈʌndʌns/",
+    "meaning": "bolluk",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 603,
+    "word": "accelerate",
+    "pronunciation": "/æksˈɛlɝˌeɪt/",
+    "meaning": "hızlandırmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 604,
+    "word": "accessible",
+    "pronunciation": "/æksˈɛsʌbʌl/",
+    "meaning": "erişilebilir",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 605,
+    "word": "accountability",
+    "pronunciation": "/ʌkˈaʊntʌbˌɪlɪti/",
+    "meaning": "hesap verebilirlik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 606,
+    "word": "accumulate",
+    "pronunciation": "/ʌkjˈumjʌlˌeɪt/",
+    "meaning": "biriktirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 607,
+    "word": "acknowledge",
+    "pronunciation": "/æknˈɑlɪdʒ/",
+    "meaning": "kabul etmek",
+    "example": "He acknowledged his mistake.",
+    "exampleTranslation": "Hatasını kabul etti.",
+    "level": "B2"
+  },
+  {
+    "id": 608,
+    "word": "acquire",
+    "pronunciation": "/ʌkwˈaɪɝ/",
+    "meaning": "edinmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 609,
+    "word": "acquisition",
+    "pronunciation": "/ˌækwʌzˈɪʃʌn/",
+    "meaning": "edinim",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 610,
+    "word": "activate",
+    "pronunciation": "/ˈæktʌvˌeɪt/",
+    "meaning": "etkinleştirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 611,
+    "word": "adaptation",
+    "pronunciation": "/ˌædʌptˈeɪʃʌn/",
+    "meaning": "uyarlama",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 612,
+    "word": "adjacent",
+    "pronunciation": "/ʌdʒˈeɪsʌnt/",
+    "meaning": "bitişik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 613,
+    "word": "administration",
+    "pronunciation": "/ædmˌɪnɪstɹˈeɪʃʌn/",
+    "meaning": "yönetim",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 614,
+    "word": "administrative",
+    "pronunciation": "/ʌdmˈɪnʌstɹˌeɪtɪv/",
+    "meaning": "idari",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 615,
+    "word": "advocate",
+    "pronunciation": "/ˈædvʌkʌt/",
+    "meaning": "savunmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 616,
+    "word": "allocate",
+    "pronunciation": "/ˈælʌkˌeɪt/",
+    "meaning": "tahsis etmek",
+    "example": "We should allocate more resources.",
+    "exampleTranslation": "Daha fazla kaynak ayırmalıyız.",
+    "level": "B2"
+  },
+  {
+    "id": 617,
+    "word": "allocation",
+    "pronunciation": "/ˌælʌkˈeɪʃʌn/",
+    "meaning": "tahsis",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 618,
+    "word": "alter",
+    "pronunciation": "/ˈɔltɝ/",
+    "meaning": "değiştirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 619,
+    "word": "ambiguity",
+    "pronunciation": "/ˌæmbɪɡjˈuʌti/",
+    "meaning": "belirsizlik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 620,
+    "word": "ambiguous",
+    "pronunciation": "/æmbˈɪɡjuʌs/",
+    "meaning": "muğlak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 621,
+    "word": "amend",
+    "pronunciation": "/ʌmˈɛnd/",
+    "meaning": "değişiklik yapmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 622,
+    "word": "amendment",
+    "pronunciation": "/ʌmˈɛndmʌnt/",
+    "meaning": "değişiklik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 623,
+    "word": "anticipate",
+    "pronunciation": "/æntˈɪsʌpˌeɪt/",
+    "meaning": "öngörmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 624,
+    "word": "apparent",
+    "pronunciation": "/ʌpˈɛɹʌnt/",
+    "meaning": "görünür",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 625,
+    "word": "applicable",
+    "pronunciation": "/ˈæplʌkʌbʌl/",
+    "meaning": "uygulanabilir",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 626,
+    "word": "appoint",
+    "pronunciation": "/ʌpˈɔɪnt/",
+    "meaning": "atamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 627,
+    "word": "arbitrary",
+    "pronunciation": "/ˈɑɹbʌtɹˌɛɹi/",
+    "meaning": "keyfî",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 628,
+    "word": "artificial",
+    "pronunciation": "/ˌɑɹtʌfˈɪʃʌl/",
+    "meaning": "yapay",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 629,
+    "word": "assemble",
+    "pronunciation": "/ʌsˈɛmbʌl/",
+    "meaning": "bir araya getirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 630,
+    "word": "assert",
+    "pronunciation": "/ʌsˈɝt/",
+    "meaning": "ileri sürmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 631,
+    "word": "asset",
+    "pronunciation": "/ˈæsˌɛt/",
+    "meaning": "varlık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 632,
+    "word": "attribute",
+    "pronunciation": "/ˈætɹʌbjˌut/",
+    "meaning": "özellik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 633,
+    "word": "authenticate",
+    "pronunciation": "/ɔθˈɛntʌkˌeɪt/",
+    "meaning": "kimlik doğrulamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 634,
+    "word": "authentication",
+    "pronunciation": "/ɔθˌɛntʌkˈeɪʃʌn/",
+    "meaning": "kimlik doğrulama",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 635,
+    "word": "autonomous",
+    "pronunciation": "/ɔtˈɑnʌmʌs/",
+    "meaning": "özerk",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 636,
+    "word": "bias",
+    "pronunciation": "/bˈaɪʌs/",
+    "meaning": "önyargı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 637,
+    "word": "biased",
+    "pronunciation": "/bˈaɪʌst/",
+    "meaning": "taraflı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 638,
+    "word": "capability",
+    "pronunciation": "/kˌeɪpʌbˈɪlʌti/",
+    "meaning": "kabiliyet",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 639,
+    "word": "cease",
+    "pronunciation": "/sˈis/",
+    "meaning": "sona ermek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 640,
+    "word": "clarify",
+    "pronunciation": "/klˈɛɹʌfˌaɪ/",
+    "meaning": "açıklığa kavuşturmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 641,
+    "word": "clarification",
+    "pronunciation": "/klˌɛɹʌfʌkˈeɪʃʌn/",
+    "meaning": "açıklama",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 642,
+    "word": "coherent",
+    "pronunciation": "/koʊhˈɪɹʌnt/",
+    "meaning": "tutarlı",
+    "example": "Her explanation was clear and coherent.",
+    "exampleTranslation": "Açıklaması açık ve tutarlıydı.",
+    "level": "B2"
+  },
+  {
+    "id": 643,
+    "word": "collaborate",
+    "pronunciation": "/kʌlˈæbɝˌeɪt/",
+    "meaning": "iş birliği yapmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 644,
+    "word": "collaboration",
+    "pronunciation": "/kʌlˌæbɝˈeɪʃʌn/",
+    "meaning": "iş birliği",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 645,
+    "word": "commence",
+    "pronunciation": "/kʌmˈɛns/",
+    "meaning": "başlamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 646,
+    "word": "commodity",
+    "pronunciation": "/kʌmˈɑdʌti/",
+    "meaning": "emtia",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 647,
+    "word": "compensate",
+    "pronunciation": "/kˈɑmpʌnsˌeɪt/",
+    "meaning": "telafi etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 648,
+    "word": "compensation",
+    "pronunciation": "/kˌɑmpʌnsˈeɪʃʌn/",
+    "meaning": "tazminat",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 649,
+    "word": "compile",
+    "pronunciation": "/kʌmpˈaɪl/",
+    "meaning": "derlemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 650,
+    "word": "complement",
+    "pronunciation": "/kˈɑmplʌmʌnt/",
+    "meaning": "tamamlamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 651,
+    "word": "compliance",
+    "pronunciation": "/kʌmplˈaɪʌns/",
+    "meaning": "uyum",
+    "example": "The company checks compliance with the rules.",
+    "exampleTranslation": "Şirket kurallara uyumu kontrol ediyor.",
+    "level": "B2"
+  },
+  {
+    "id": 652,
+    "word": "comply",
+    "pronunciation": "/kʌmplˈaɪ/",
+    "meaning": "uymak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 653,
+    "word": "comprehensive",
+    "pronunciation": "/kˌɑmpɹihˈɛnsɪv/",
+    "meaning": "kapsamlı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 654,
+    "word": "comprise",
+    "pronunciation": "/kʌmpɹˈaɪz/",
+    "meaning": "içermek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 655,
+    "word": "conceal",
+    "pronunciation": "/kʌnsˈil/",
+    "meaning": "gizlemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 656,
+    "word": "concede",
+    "pronunciation": "/kʌnsˈid/",
+    "meaning": "kabul etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 657,
+    "word": "concurrent",
+    "pronunciation": "/kʌnkˈɝʌnt/",
+    "meaning": "eş zamanlı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 658,
+    "word": "confidential",
+    "pronunciation": "/kˌɑnfʌdˈɛnʃʌl/",
+    "meaning": "gizli",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 659,
+    "word": "confidentiality",
+    "pronunciation": "/kˌɑnfʌdˌɛnʃiˈælʌti/",
+    "meaning": "gizlilik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 660,
+    "word": "configure",
+    "pronunciation": "/kʌnfˈɪɡjɝ/",
+    "meaning": "yapılandırmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 661,
+    "word": "configuration",
+    "pronunciation": "/kʌnfˌɪɡjɝˈeɪʃʌn/",
+    "meaning": "yapılandırma",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 662,
+    "word": "consensus",
+    "pronunciation": "/kʌnsˈɛnsʌs/",
+    "meaning": "uzlaşı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 663,
+    "word": "consequently",
+    "pronunciation": "/kˈɑnsʌkwʌntli/",
+    "meaning": "dolayısıyla",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 664,
+    "word": "conservation",
+    "pronunciation": "/kˌɑnsɝvˈeɪʃʌn/",
+    "meaning": "koruma",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 665,
+    "word": "considerable",
+    "pronunciation": "/kʌnsˈɪdɝʌbʌl/",
+    "meaning": "kayda değer",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 666,
+    "word": "consistent",
+    "pronunciation": "/kʌnsˈɪstʌnt/",
+    "meaning": "tutarlı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 667,
+    "word": "consistency",
+    "pronunciation": "/kʌnsˈɪstʌnsi/",
+    "meaning": "tutarlılık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 668,
+    "word": "consolidate",
+    "pronunciation": "/kʌnsˈɑlɪdˌeɪt/",
+    "meaning": "pekiştirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 669,
+    "word": "constraint",
+    "pronunciation": "/kʌnstɹˈeɪnt/",
+    "meaning": "kısıt",
+    "example": "Time is our biggest constraint.",
+    "exampleTranslation": "Zaman en büyük kısıtımız.",
+    "level": "B2"
+  },
+  {
+    "id": 670,
+    "word": "consult",
+    "pronunciation": "/kʌnsˈʌlt/",
+    "meaning": "danışmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 671,
+    "word": "consultation",
+    "pronunciation": "/kˌɑnsʌltˈeɪʃʌn/",
+    "meaning": "danışma",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 672,
+    "word": "consumer",
+    "pronunciation": "/kʌnsˈumɝ/",
+    "meaning": "tüketici",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 673,
+    "word": "contemporary",
+    "pronunciation": "/kʌntˈɛmpɝˌɛɹi/",
+    "meaning": "çağdaş",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 674,
+    "word": "contradict",
+    "pronunciation": "/kˌɑntɹʌdˈɪkt/",
+    "meaning": "çelişmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 675,
+    "word": "contradiction",
+    "pronunciation": "/kˌɑntɹʌdˈɪkʃʌn/",
+    "meaning": "çelişki",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 676,
+    "word": "controversial",
+    "pronunciation": "/kˌɑntɹʌvˈɝʃʌl/",
+    "meaning": "tartışmalı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 677,
+    "word": "conventional",
+    "pronunciation": "/kʌnvˈɛnʃʌnʌl/",
+    "meaning": "geleneksel",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 678,
+    "word": "convert",
+    "pronunciation": "/kˈɑnvɝt/",
+    "meaning": "dönüştürmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 679,
+    "word": "conversion",
+    "pronunciation": "/kʌnvˈɝʒʌn/",
+    "meaning": "dönüşüm",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 680,
+    "word": "coordinate",
+    "pronunciation": "/koʊˈɔɹdʌnʌt/",
+    "meaning": "koordine etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 681,
+    "word": "coordination",
+    "pronunciation": "/koʊˌɔɹdʌnˈeɪʃʌn/",
+    "meaning": "koordinasyon",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 682,
+    "word": "corporate",
+    "pronunciation": "/kˈɔɹpɝʌt/",
+    "meaning": "kurumsal",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 683,
+    "word": "correspond",
+    "pronunciation": "/kˌɔɹʌspˈɑnd/",
+    "meaning": "karşılık gelmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 684,
+    "word": "correlation",
+    "pronunciation": "/kˌɔɹʌlˈeɪʃʌn/",
+    "meaning": "korelasyon",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 685,
+    "word": "counterpart",
+    "pronunciation": "/kˈaʊntɝpˌɑɹt/",
+    "meaning": "muadil",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 686,
+    "word": "criteria",
+    "pronunciation": "/kɹaɪtˈɪɹiʌ/",
+    "meaning": "ölçütler",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 687,
+    "word": "criterion",
+    "pronunciation": "/kɹaɪtˈɪɹiʌn/",
+    "meaning": "ölçüt",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 688,
+    "word": "crucial",
+    "pronunciation": "/kɹˈuʃʌl/",
+    "meaning": "hayati",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 689,
+    "word": "currency",
+    "pronunciation": "/kˈɝʌnsi/",
+    "meaning": "para birimi",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 690,
+    "word": "database",
+    "pronunciation": "/dˈeɪtʌbˌeɪs/",
+    "meaning": "veritabanı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 691,
+    "word": "deduction",
+    "pronunciation": "/dɪdˈʌkʃʌn/",
+    "meaning": "çıkarım",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 692,
+    "word": "deficiency",
+    "pronunciation": "/dɪfˈɪʃʌnsi/",
+    "meaning": "eksiklik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 693,
+    "word": "deliberately",
+    "pronunciation": "/dɪlˈɪbɝʌtli/",
+    "meaning": "kasıtlı olarak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 694,
+    "word": "deploy",
+    "pronunciation": "/dɪplˈɔɪ/",
+    "meaning": "dağıtıma almak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 695,
+    "word": "deployment",
+    "pronunciation": "/dɪplˈɔɪmʌnt/",
+    "meaning": "dağıtım",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 696,
+    "word": "derive",
+    "pronunciation": "/dɝˈaɪv/",
+    "meaning": "türetmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 697,
+    "word": "desirable",
+    "pronunciation": "/dɪzˈaɪɹʌbʌl/",
+    "meaning": "arzu edilen",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 698,
+    "word": "deteriorate",
+    "pronunciation": "/dɪtˈɪɹiɝˌeɪt/",
+    "meaning": "kötüleşmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 699,
+    "word": "deviation",
+    "pronunciation": "/dˌiviˈeɪʃʌn/",
+    "meaning": "sapma",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 700,
+    "word": "diagnose",
+    "pronunciation": "/dˌaɪʌɡnˈoʊs/",
+    "meaning": "teşhis etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 701,
+    "word": "diagnosis",
+    "pronunciation": "/dˌaɪʌɡnˈoʊsʌs/",
+    "meaning": "teşhis",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 702,
+    "word": "differentiate",
+    "pronunciation": "/dˌɪfɝˈɛnʃiˌeɪt/",
+    "meaning": "ayırt etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 703,
+    "word": "dilemma",
+    "pronunciation": "/dɪlˈɛmʌ/",
+    "meaning": "ikilem",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 704,
+    "word": "dimension",
+    "pronunciation": "/dɪmˈɛnʃʌn/",
+    "meaning": "boyut",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 705,
+    "word": "disclose",
+    "pronunciation": "/dɪsklˈoʊz/",
+    "meaning": "ifşa etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 706,
+    "word": "disclosure",
+    "pronunciation": "/dɪsklˈoʊʒɝ/",
+    "meaning": "ifşa",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 707,
+    "word": "discrimination",
+    "pronunciation": "/dɪskɹˌɪmʌnˈeɪʃʌn/",
+    "meaning": "ayrımcılık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 708,
+    "word": "dismiss",
+    "pronunciation": "/dɪsmˈɪs/",
+    "meaning": "reddetmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 709,
+    "word": "displace",
+    "pronunciation": "/dɪsplˈeɪs/",
+    "meaning": "yerinden etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 710,
+    "word": "distinct",
+    "pronunciation": "/dɪstˈɪŋkt/",
+    "meaning": "farklı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 711,
+    "word": "distinction",
+    "pronunciation": "/dɪstˈɪŋkʃʌn/",
+    "meaning": "ayrım",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 712,
+    "word": "distinguish",
+    "pronunciation": "/dɪstˈɪŋɡwɪʃ/",
+    "meaning": "ayırt etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 713,
+    "word": "diverse",
+    "pronunciation": "/daɪvˈɝs/",
+    "meaning": "çeşitli",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 714,
+    "word": "diversity",
+    "pronunciation": "/dɪvˈɝsɪti/",
+    "meaning": "çeşitlilik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 715,
+    "word": "dominant",
+    "pronunciation": "/dˈɑmʌnʌnt/",
+    "meaning": "baskın",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 716,
+    "word": "dominate",
+    "pronunciation": "/dˈɑmʌnˌeɪt/",
+    "meaning": "egemen olmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 717,
+    "word": "dynamic",
+    "pronunciation": "/daɪnˈæmɪk/",
+    "meaning": "dinamik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 718,
+    "word": "elaborate",
+    "pronunciation": "/ɪlˈæbɹʌt/",
+    "meaning": "ayrıntılandırmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 719,
+    "word": "eliminate",
+    "pronunciation": "/ɪlˈɪmʌnˌeɪt/",
+    "meaning": "ortadan kaldırmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 720,
+    "word": "emerge",
+    "pronunciation": "/ɪmˈɝdʒ/",
+    "meaning": "ortaya çıkmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 721,
+    "word": "emergence",
+    "pronunciation": "/ɪmˈɝdʒʌns/",
+    "meaning": "ortaya çıkış",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 722,
+    "word": "empirical",
+    "pronunciation": "/ˌɛmpˈɪɹɪkʌl/",
+    "meaning": "deneysel",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 723,
+    "word": "empower",
+    "pronunciation": "/ɪmpˈaʊɝ/",
+    "meaning": "güçlendirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 724,
+    "word": "enforce",
+    "pronunciation": "/ɛnfˈɔɹs/",
+    "meaning": "uygulamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 725,
+    "word": "enforcement",
+    "pronunciation": "/ɛnfˈɔɹsmʌnt/",
+    "meaning": "yaptırım",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 726,
+    "word": "enterprise",
+    "pronunciation": "/ˈɛntɝpɹˌaɪz/",
+    "meaning": "işletme",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 727,
+    "word": "entity",
+    "pronunciation": "/ˈɛntʌti/",
+    "meaning": "varlık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 728,
+    "word": "equivalent",
+    "pronunciation": "/ɪkwˈɪvʌlʌnt/",
+    "meaning": "eşdeğer",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 729,
+    "word": "ethical",
+    "pronunciation": "/ˈɛθɪkʌl/",
+    "meaning": "etik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 730,
+    "word": "ethics",
+    "pronunciation": "/ˈɛθɪks/",
+    "meaning": "etik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 731,
+    "word": "exceed",
+    "pronunciation": "/ɪksˈid/",
+    "meaning": "aşmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 732,
+    "word": "exclude",
+    "pronunciation": "/ɪksklˈud/",
+    "meaning": "hariç tutmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 733,
+    "word": "exclusion",
+    "pronunciation": "/ɪksklˈuʒʌn/",
+    "meaning": "dışlama",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 734,
+    "word": "execute",
+    "pronunciation": "/ˈɛksʌkjˌut/",
+    "meaning": "yürütmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 735,
+    "word": "execution",
+    "pronunciation": "/ˌɛksʌkjˈuʃʌn/",
+    "meaning": "yürütme",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 736,
+    "word": "exhibit",
+    "pronunciation": "/ɪɡzˈɪbɪt/",
+    "meaning": "sergilemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 737,
+    "word": "explicit",
+    "pronunciation": "/ɪksplˈɪsʌt/",
+    "meaning": "açık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 738,
+    "word": "exposure",
+    "pronunciation": "/ɪkspˈoʊʒɝ/",
+    "meaning": "maruz kalma",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 739,
+    "word": "facilitate",
+    "pronunciation": "/fʌsˈɪlʌtˌeɪt/",
+    "meaning": "kolaylaştırmak",
+    "example": "This tool will facilitate communication.",
+    "exampleTranslation": "Bu araç iletişimi kolaylaştıracak.",
+    "level": "B2"
+  },
+  {
+    "id": 740,
+    "word": "feasible",
+    "pronunciation": "/fˈizʌbʌl/",
+    "meaning": "uygulanabilir",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 741,
+    "word": "feasibility",
+    "pronunciation": "/fˌizʌbˈɪlʌti/",
+    "meaning": "uygulanabilirlik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 742,
+    "word": "fluctuate",
+    "pronunciation": "/flˈʌktʃʌwˌeɪt/",
+    "meaning": "dalgalanmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 743,
+    "word": "fluctuation",
+    "pronunciation": "/flˌʌktʃuˈeɪʃʌn/",
+    "meaning": "dalgalanma",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 744,
+    "word": "framework",
+    "pronunciation": "/fɹˈeɪmwˌɝk/",
+    "meaning": "çerçeve",
+    "example": "We need a clear framework for this project.",
+    "exampleTranslation": "Bu proje için açık bir çerçeveye ihtiyacımız var.",
+    "level": "B2"
+  },
+  {
+    "id": 745,
+    "word": "fraud",
+    "pronunciation": "/fɹˈɔd/",
+    "meaning": "dolandırıcılık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 746,
+    "word": "fulfil",
+    "pronunciation": "/fʊlfˈɪl/",
+    "meaning": "yerine getirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 747,
+    "word": "funding",
+    "pronunciation": "/fˈʌndɪŋ/",
+    "meaning": "finansman",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 748,
+    "word": "hierarchy",
+    "pronunciation": "/hˈaɪɝˌɑɹki/",
+    "meaning": "hiyerarşi",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 749,
+    "word": "hypothesis",
+    "pronunciation": "/haɪpˈɑθʌsʌs/",
+    "meaning": "hipotez",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 750,
+    "word": "identical",
+    "pronunciation": "/aɪdˈɛntɪkʌl/",
+    "meaning": "özdeş",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 751,
+    "word": "ideology",
+    "pronunciation": "/ˌaɪdiˈɑlʌdʒi/",
+    "meaning": "ideoloji",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 752,
+    "word": "implicit",
+    "pronunciation": "/ˌɪmplˈɪsʌt/",
+    "meaning": "örtük",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 753,
+    "word": "impose",
+    "pronunciation": "/ˌɪmpˈoʊz/",
+    "meaning": "dayatmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 754,
+    "word": "incentive",
+    "pronunciation": "/ˌɪnsˈɛntɪv/",
+    "meaning": "teşvik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 755,
+    "word": "incorporate",
+    "pronunciation": "/ˌɪnkˈɔɹpɝˌeɪt/",
+    "meaning": "dâhil etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 756,
+    "word": "inequality",
+    "pronunciation": "/ˌɪnɪkwˈɑlʌti/",
+    "meaning": "eşitsizlik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 757,
+    "word": "inevitable",
+    "pronunciation": "/ˌɪnˈɛvʌtʌbʌl/",
+    "meaning": "kaçınılmaz",
+    "example": "Some changes are inevitable.",
+    "exampleTranslation": "Bazı değişiklikler kaçınılmazdır.",
+    "level": "B2"
+  },
+  {
+    "id": 758,
+    "word": "infrastructure",
+    "pronunciation": "/ˌɪnfɹʌstɹˈʌktʃɝ/",
+    "meaning": "altyapı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 759,
+    "word": "inherent",
+    "pronunciation": "/ɪnhˈɪɹʌnt/",
+    "meaning": "doğasında olan",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 760,
+    "word": "inhibit",
+    "pronunciation": "/ˌɪnhˈɪbʌt/",
+    "meaning": "engellemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 761,
+    "word": "integrity",
+    "pronunciation": "/ˌɪntˈɛɡɹʌti/",
+    "meaning": "bütünlük",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 762,
+    "word": "intellectual",
+    "pronunciation": "/ˌɪntʌlˈɛktʃuʌl/",
+    "meaning": "entelektüel",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 763,
+    "word": "intensive",
+    "pronunciation": "/ˌɪntˈɛnsɪv/",
+    "meaning": "yoğun",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 764,
+    "word": "interfere",
+    "pronunciation": "/ˌɪntɝfˈɪɹ/",
+    "meaning": "müdahale etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 765,
+    "word": "interference",
+    "pronunciation": "/ˌɪntɝfˈɪɹʌns/",
+    "meaning": "müdahale",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 766,
+    "word": "intermediate",
+    "pronunciation": "/ˌɪntɝmˈidiɪt/",
+    "meaning": "orta düzey",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 767,
+    "word": "interpretive",
+    "pronunciation": "/ˌɪntˈɝpɹʌtɪv/",
+    "meaning": "yorumlayıcı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 768,
+    "word": "intervention",
+    "pronunciation": "/ˌɪntɝvˈɛnʃʌn/",
+    "meaning": "müdahale",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 769,
+    "word": "intrinsic",
+    "pronunciation": "/ˌɪntɹˈɪnsɪk/",
+    "meaning": "içsel",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 770,
+    "word": "inventory",
+    "pronunciation": "/ˌɪnvʌntˈɔɹi/",
+    "meaning": "envanter",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 771,
+    "word": "irrelevant",
+    "pronunciation": "/ˌɪɹˈɛlʌvʌnt/",
+    "meaning": "ilgisiz",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 772,
+    "word": "isolate",
+    "pronunciation": "/ˈaɪsʌlˌeɪt/",
+    "meaning": "yalıtmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 773,
+    "word": "isolation",
+    "pronunciation": "/ˌaɪsʌlˈeɪʃʌn/",
+    "meaning": "yalıtım",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 774,
+    "word": "legitimate",
+    "pronunciation": "/lʌdʒˈɪtʌmʌt/",
+    "meaning": "meşru",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 775,
+    "word": "liability",
+    "pronunciation": "/lˌaɪʌbˈɪlɪti/",
+    "meaning": "yükümlülük",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 776,
+    "word": "likelihood",
+    "pronunciation": "/lˈaɪklihˌʊd/",
+    "meaning": "olasılık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 777,
+    "word": "likewise",
+    "pronunciation": "/lˈaɪkwˌaɪz/",
+    "meaning": "benzer şekilde",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 778,
+    "word": "literature",
+    "pronunciation": "/lˈɪtɝʌtʃɝ/",
+    "meaning": "literatür",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 779,
+    "word": "mandatory",
+    "pronunciation": "/mˈændʌtˌɔɹi/",
+    "meaning": "zorunlu",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 780,
+    "word": "manipulate",
+    "pronunciation": "/mʌnˈɪpjʌlˌeɪt/",
+    "meaning": "yönlendirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 781,
+    "word": "manipulation",
+    "pronunciation": "/mʌnˌɪpjʌlˈeɪʃʌn/",
+    "meaning": "manipülasyon",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 782,
+    "word": "mechanism",
+    "pronunciation": "/mˈɛkʌnˌɪzʌm/",
+    "meaning": "mekanizma",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 783,
+    "word": "methodology",
+    "pronunciation": "/mˌɛθʌdˈɑlʌdʒi/",
+    "meaning": "metodoloji",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 784,
+    "word": "mitigate",
+    "pronunciation": "/mˈɪtʌɡˌeɪt/",
+    "meaning": "hafifletmek",
+    "example": "We need to mitigate the risks.",
+    "exampleTranslation": "Riskleri azaltmamız gerekiyor.",
+    "level": "B2"
+  },
+  {
+    "id": 785,
+    "word": "moderate",
+    "pronunciation": "/mˈɑdɝʌt/",
+    "meaning": "ılımlı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 786,
+    "word": "modify",
+    "pronunciation": "/mˈɑdʌfˌaɪ/",
+    "meaning": "değiştirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 787,
+    "word": "modification",
+    "pronunciation": "/mˌɑdʌfʌkˈeɪʃʌn/",
+    "meaning": "değişiklik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 788,
+    "word": "monitoring",
+    "pronunciation": "/mˈɑnʌtɝɪŋ/",
+    "meaning": "izleme",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 789,
+    "word": "mutually",
+    "pronunciation": "/mjˈutʃuʌli/",
+    "meaning": "karşılıklı olarak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 790,
+    "word": "notion",
+    "pronunciation": "/nˈoʊʃʌn/",
+    "meaning": "kavram",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 791,
+    "word": "obstacle",
+    "pronunciation": "/ˈɑbstʌkʌl/",
+    "meaning": "engel",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 792,
+    "word": "offset",
+    "pronunciation": "/ɔfsˈɛt/",
+    "meaning": "dengelemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 793,
+    "word": "ongoing",
+    "pronunciation": "/ˈɑnɡˌoʊɪŋ/",
+    "meaning": "devam eden",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 794,
+    "word": "optimal",
+    "pronunciation": "/ˈɑptʌmʌl/",
+    "meaning": "en uygun",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 795,
+    "word": "optimize",
+    "pronunciation": "/ˈɑptʌmˌaɪz/",
+    "meaning": "eniyilemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 796,
+    "word": "orientation",
+    "pronunciation": "/ˌɔɹiɛntˈeɪʃʌn/",
+    "meaning": "yönelim",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 797,
+    "word": "outlook",
+    "pronunciation": "/ˈaʊtlˌʊk/",
+    "meaning": "bakış açısı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 798,
+    "word": "parameter",
+    "pronunciation": "/pɝˈæmʌtɝ/",
+    "meaning": "parametre",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 799,
+    "word": "perceive",
+    "pronunciation": "/pɝsˈiv/",
+    "meaning": "algılamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 800,
+    "word": "perception",
+    "pronunciation": "/pɝsˈɛpʃʌn/",
+    "meaning": "algı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 801,
+    "word": "persist",
+    "pronunciation": "/pɝsˈɪst/",
+    "meaning": "ısrar etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 802,
+    "word": "persistent",
+    "pronunciation": "/pɝsˈɪstʌnt/",
+    "meaning": "kalıcı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 803,
+    "word": "preliminary",
+    "pronunciation": "/pɹɪlˈɪmʌnˌɛɹi/",
+    "meaning": "ön",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 804,
+    "word": "preserve",
+    "pronunciation": "/pɹʌzˈɝv/",
+    "meaning": "korumak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 805,
+    "word": "preservation",
+    "pronunciation": "/pɹˌɛzɝvˈeɪʃʌn/",
+    "meaning": "koruma",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 806,
+    "word": "presume",
+    "pronunciation": "/pɹɪzˈum/",
+    "meaning": "varsaymak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 807,
+    "word": "prevail",
+    "pronunciation": "/pɹɪvˈeɪl/",
+    "meaning": "üstün gelmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 808,
+    "word": "prohibit",
+    "pronunciation": "/pɹoʊhˈɪbʌt/",
+    "meaning": "yasaklamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 809,
+    "word": "prohibition",
+    "pronunciation": "/pɹˌoʊʌbˈɪʃʌn/",
+    "meaning": "yasak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 810,
+    "word": "prominent",
+    "pronunciation": "/pɹˈɑmʌnʌnt/",
+    "meaning": "önde gelen",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 811,
+    "word": "proportion",
+    "pronunciation": "/pɹʌpˈɔɹʃʌn/",
+    "meaning": "oran",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 812,
+    "word": "proportional",
+    "pronunciation": "/pɹʌpˈɔɹʃʌnʌl/",
+    "meaning": "orantılı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 813,
+    "word": "prospect",
+    "pronunciation": "/pɹˈɑspɛkt/",
+    "meaning": "olasılık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 814,
+    "word": "protocol",
+    "pronunciation": "/pɹˈoʊtʌkˌɑl/",
+    "meaning": "protokol",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 815,
+    "word": "provision",
+    "pronunciation": "/pɹʌvˈɪʒʌn/",
+    "meaning": "hüküm",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 816,
+    "word": "qualitative",
+    "pronunciation": "/kwˈɑlʌtˌeɪtɪv/",
+    "meaning": "nitel",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 817,
+    "word": "quantitative",
+    "pronunciation": "/kwˈɑntɪtˌeɪtɪv/",
+    "meaning": "nicel",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 818,
+    "word": "random",
+    "pronunciation": "/ɹˈændʌm/",
+    "meaning": "rastgele",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 819,
+    "word": "rational",
+    "pronunciation": "/ɹˈæʃʌnʌl/",
+    "meaning": "akılcı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 820,
+    "word": "reassure",
+    "pronunciation": "/ɹˌiʌʃˈʊɹ/",
+    "meaning": "güvence vermek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 821,
+    "word": "reciprocal",
+    "pronunciation": "/ɹɪsˈɪpɹʌkʌl/",
+    "meaning": "karşılıklı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 822,
+    "word": "reconcile",
+    "pronunciation": "/ɹˈɛkʌnsˌaɪl/",
+    "meaning": "uzlaştırmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 823,
+    "word": "refine",
+    "pronunciation": "/ɹʌfˈaɪn/",
+    "meaning": "iyileştirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 824,
+    "word": "reinforce",
+    "pronunciation": "/ɹˌiɪnfˈɔɹs/",
+    "meaning": "pekiştirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 825,
+    "word": "reluctant",
+    "pronunciation": "/ɹɪlˈʌktʌnt/",
+    "meaning": "isteksiz",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 826,
+    "word": "remedy",
+    "pronunciation": "/ɹˈɛmʌdi/",
+    "meaning": "çare",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 827,
+    "word": "render",
+    "pronunciation": "/ɹˈɛndɝ/",
+    "meaning": "hâle getirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 828,
+    "word": "replicate",
+    "pronunciation": "/ɹˈɛplʌkˌeɪt/",
+    "meaning": "çoğaltmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 829,
+    "word": "reputation",
+    "pronunciation": "/ɹˌɛpjʌtˈeɪʃʌn/",
+    "meaning": "itibar",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 830,
+    "word": "resilience",
+    "pronunciation": "/ɹɪzˈɪliʌns/",
+    "meaning": "dayanıklılık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 831,
+    "word": "resilient",
+    "pronunciation": "/ɹɪzˈɪljʌnt/",
+    "meaning": "dayanıklı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 832,
+    "word": "resolve",
+    "pronunciation": "/ɹizˈɑlv/",
+    "meaning": "çözmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 833,
+    "word": "respective",
+    "pronunciation": "/ɹɪspˈɛktɪv/",
+    "meaning": "ilgili",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 834,
+    "word": "respectively",
+    "pronunciation": "/ɹɪspˈɛktɪvli/",
+    "meaning": "sırasıyla",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 835,
+    "word": "restore",
+    "pronunciation": "/ɹɪstˈɔɹ/",
+    "meaning": "eski hâline getirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 836,
+    "word": "restructure",
+    "pronunciation": "/ɹistɹˈʌktʃɝ/",
+    "meaning": "yeniden yapılandırmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 837,
+    "word": "revenue",
+    "pronunciation": "/ɹˈɛvʌnˌu/",
+    "meaning": "gelir",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 838,
+    "word": "rigorous",
+    "pronunciation": "/ɹˈɪɡɝʌs/",
+    "meaning": "titiz",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 839,
+    "word": "robust",
+    "pronunciation": "/ɹoʊbˈʌst/",
+    "meaning": "sağlam",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 840,
+    "word": "scenario",
+    "pronunciation": "/sɪnˈɛɹioʊ/",
+    "meaning": "senaryo",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 841,
+    "word": "scope",
+    "pronunciation": "/skˈoʊp/",
+    "meaning": "kapsam",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 842,
+    "word": "scrutinize",
+    "pronunciation": "/skɹˈutʌnˌaɪz/",
+    "meaning": "titizlikle incelemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 843,
+    "word": "segment",
+    "pronunciation": "/sˈɛɡmʌnt/",
+    "meaning": "bölüm",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 844,
+    "word": "selective",
+    "pronunciation": "/sʌlˈɛktɪv/",
+    "meaning": "seçici",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 845,
+    "word": "simulate",
+    "pronunciation": "/sˈɪmjʌlʌt/",
+    "meaning": "benzetim yapmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 846,
+    "word": "simulation",
+    "pronunciation": "/sˌɪmjʌlˈeɪʃʌn/",
+    "meaning": "benzetim",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 847,
+    "word": "simultaneous",
+    "pronunciation": "/sˌaɪmʌltˈeɪniʌs/",
+    "meaning": "eş zamanlı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 848,
+    "word": "solely",
+    "pronunciation": "/sˈoʊʌli/",
+    "meaning": "yalnızca",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 849,
+    "word": "specification",
+    "pronunciation": "/spˌɛsɪfɪkˈeɪʃʌn/",
+    "meaning": "şartname",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 850,
+    "word": "stakeholder",
+    "pronunciation": "/stˈeɪkhˌoʊldɝ/",
+    "meaning": "paydaş",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "B2"
+  },
+  {
+    "id": 851,
+    "word": "abide",
+    "pronunciation": "/ʌbˈaɪd/",
+    "meaning": "uymak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 852,
+    "word": "abolish",
+    "pronunciation": "/ʌbˈɑlɪʃ/",
+    "meaning": "yürürlükten kaldırmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 853,
+    "word": "abrupt",
+    "pronunciation": "/ʌbɹˈʌpt/",
+    "meaning": "ani",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 854,
+    "word": "abstain",
+    "pronunciation": "/ʌbstˈeɪn/",
+    "meaning": "kaçınmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 855,
+    "word": "accommodate",
+    "pronunciation": "/ʌkˈɑmʌdˌeɪt/",
+    "meaning": "uyum sağlamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 856,
+    "word": "accountable",
+    "pronunciation": "/ʌkˈaʊntʌbʌl/",
+    "meaning": "hesap verebilir",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 857,
+    "word": "accrue",
+    "pronunciation": "/ʌkɹˈu/",
+    "meaning": "birikmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 858,
+    "word": "adhere",
+    "pronunciation": "/ʌdhˈɪɹ/",
+    "meaning": "bağlı kalmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 859,
+    "word": "adverse",
+    "pronunciation": "/ædvˈɝs/",
+    "meaning": "olumsuz",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 860,
+    "word": "alleviate",
+    "pronunciation": "/ʌlˈiviˌeɪt/",
+    "meaning": "hafifletmek",
+    "example": "The new policy may alleviate the problem.",
+    "exampleTranslation": "Yeni politika sorunu hafifletebilir.",
+    "level": "C1"
+  },
+  {
+    "id": 861,
+    "word": "allegation",
+    "pronunciation": "/ˌælʌɡˈeɪʃʌn/",
+    "meaning": "iddia",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 862,
+    "word": "allege",
+    "pronunciation": "/ʌlˈɛdʒ/",
+    "meaning": "iddia etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 863,
+    "word": "allude",
+    "pronunciation": "/ʌlˈud/",
+    "meaning": "üstü kapalı değinmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 864,
+    "word": "amplify",
+    "pronunciation": "/ˈæmplʌfˌaɪ/",
+    "meaning": "artırmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 865,
+    "word": "analogy",
+    "pronunciation": "/ʌnˈælʌdʒi/",
+    "meaning": "benzetme",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 866,
+    "word": "anomaly",
+    "pronunciation": "/ʌnˈɑmʌli/",
+    "meaning": "anomali",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 867,
+    "word": "apprehend",
+    "pronunciation": "/ˌæpɹɪhˈɛnd/",
+    "meaning": "kavramak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 868,
+    "word": "articulate",
+    "pronunciation": "/ɑɹtˈɪkjʌlˌeɪt/",
+    "meaning": "açıkça ifade etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 869,
+    "word": "aspiration",
+    "pronunciation": "/ˌæspɝˈeɪʃʌn/",
+    "meaning": "özlem",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 870,
+    "word": "aspire",
+    "pronunciation": "/ʌspˈaɪɹ/",
+    "meaning": "arzulamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 871,
+    "word": "assertion",
+    "pronunciation": "/ʌsˈɝʃʌn/",
+    "meaning": "iddia",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 872,
+    "word": "attain",
+    "pronunciation": "/ʌtˈeɪn/",
+    "meaning": "ulaşmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 873,
+    "word": "augment",
+    "pronunciation": "/ɔɡmˈɛnt/",
+    "meaning": "artırmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 874,
+    "word": "austerity",
+    "pronunciation": "/ˌɔstˈɛɹɪti/",
+    "meaning": "kemer sıkma",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 875,
+    "word": "backlash",
+    "pronunciation": "/bˈæklˌæʃ/",
+    "meaning": "tepki",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 876,
+    "word": "benchmark",
+    "pronunciation": "/bˈɛntʃmˌɑɹk/",
+    "meaning": "kıyas ölçütü",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 877,
+    "word": "bolster",
+    "pronunciation": "/bˈoʊlstɝ/",
+    "meaning": "güçlendirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 878,
+    "word": "breach",
+    "pronunciation": "/bɹˈitʃ/",
+    "meaning": "ihlal",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 879,
+    "word": "bureaucracy",
+    "pronunciation": "/bjʊɹˈɑkɹʌsi/",
+    "meaning": "bürokrasi",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 880,
+    "word": "catalyst",
+    "pronunciation": "/kˈætʌlʌst/",
+    "meaning": "katalizör",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 881,
+    "word": "circumvent",
+    "pronunciation": "/sˌɝkʌmvˈɛnt/",
+    "meaning": "etrafından dolaşmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 882,
+    "word": "coercion",
+    "pronunciation": "/koʊˈɝʃʌn/",
+    "meaning": "zorlama",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 883,
+    "word": "coincide",
+    "pronunciation": "/kˌoʊɪnsˈaɪd/",
+    "meaning": "aynı zamana denk gelmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 884,
+    "word": "compelling",
+    "pronunciation": "/kʌmpˈɛlɪŋ/",
+    "meaning": "ikna edici",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 885,
+    "word": "concession",
+    "pronunciation": "/kʌnsˈɛʃʌn/",
+    "meaning": "taviz",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 886,
+    "word": "conducive",
+    "pronunciation": "/kʌndˈusɪv/",
+    "meaning": "elverişli",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 887,
+    "word": "confer",
+    "pronunciation": "/kʌnfˈɝ/",
+    "meaning": "görüşmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 888,
+    "word": "constrain",
+    "pronunciation": "/kʌnstɹˈeɪn/",
+    "meaning": "kısıtlamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 889,
+    "word": "contemplate",
+    "pronunciation": "/kˈɑntʌmplˌeɪt/",
+    "meaning": "derinlemesine düşünmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 890,
+    "word": "contend",
+    "pronunciation": "/kʌntˈɛnd/",
+    "meaning": "iddia etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 891,
+    "word": "contention",
+    "pronunciation": "/kʌntˈɛnʃʌn/",
+    "meaning": "çekişme",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 892,
+    "word": "contingency",
+    "pronunciation": "/kʌntˈɪndʒʌnsi/",
+    "meaning": "olasılık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 893,
+    "word": "contrive",
+    "pronunciation": "/kʌntɹˈaɪv/",
+    "meaning": "tasarlamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 894,
+    "word": "convene",
+    "pronunciation": "/kʌnvˈin/",
+    "meaning": "toplanmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 895,
+    "word": "convey",
+    "pronunciation": "/kʌnvˈeɪ/",
+    "meaning": "iletmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 896,
+    "word": "corroborate",
+    "pronunciation": "/kɝˈɑbɝˌeɪt/",
+    "meaning": "doğrulamak",
+    "example": "The evidence may corroborate her account.",
+    "exampleTranslation": "Kanıtlar onun anlatımını doğrulayabilir.",
+    "level": "C1"
+  },
+  {
+    "id": 897,
+    "word": "counteract",
+    "pronunciation": "/kˈaʊntɝˌækt/",
+    "meaning": "etkisini gidermek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 898,
+    "word": "counterfeit",
+    "pronunciation": "/kˈaʊntɝfˌɪt/",
+    "meaning": "sahte",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 899,
+    "word": "credibility",
+    "pronunciation": "/kɹˌɛdʌbˈɪlɪti/",
+    "meaning": "güvenilirlik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 900,
+    "word": "culminate",
+    "pronunciation": "/kˈʌlmɪnˌeɪt/",
+    "meaning": "sonuçlanmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 901,
+    "word": "curtail",
+    "pronunciation": "/kɝtˈeɪl/",
+    "meaning": "kısıtlamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 902,
+    "word": "deem",
+    "pronunciation": "/dˈim/",
+    "meaning": "saymak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 903,
+    "word": "defy",
+    "pronunciation": "/dɪfˈaɪ/",
+    "meaning": "meydan okumak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 904,
+    "word": "delineate",
+    "pronunciation": "/dɪlˈɪniˌeɪt/",
+    "meaning": "ana hatlarını çizmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 905,
+    "word": "denounce",
+    "pronunciation": "/dɪnˈaʊns/",
+    "meaning": "kınamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 906,
+    "word": "depict",
+    "pronunciation": "/dɪpˈɪkt/",
+    "meaning": "tasvir etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 907,
+    "word": "deprive",
+    "pronunciation": "/dɪpɹˈaɪv/",
+    "meaning": "mahrum bırakmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 908,
+    "word": "detrimental",
+    "pronunciation": "/dˌɛtɹʌmˈɛntʌl/",
+    "meaning": "zararlı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 909,
+    "word": "devise",
+    "pronunciation": "/dɪvˈaɪz/",
+    "meaning": "tasarlamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 910,
+    "word": "discrepancy",
+    "pronunciation": "/dɪskɹˈɛpʌnsi/",
+    "meaning": "tutarsızlık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 911,
+    "word": "discretion",
+    "pronunciation": "/dɪskɹˈɛʃʌn/",
+    "meaning": "takdir yetkisi",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 912,
+    "word": "disparity",
+    "pronunciation": "/dɪspˈɛɹʌti/",
+    "meaning": "eşitsizlik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 913,
+    "word": "disrupt",
+    "pronunciation": "/dɪsɹˈʌpt/",
+    "meaning": "aksatmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 914,
+    "word": "disruption",
+    "pronunciation": "/dɪsɹˈʌpʃʌn/",
+    "meaning": "aksama",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 915,
+    "word": "disseminate",
+    "pronunciation": "/dɪsˈɛmʌnˌeɪt/",
+    "meaning": "yaymak",
+    "example": "The organization disseminates research findings.",
+    "exampleTranslation": "Kuruluş araştırma bulgularını yayıyor.",
+    "level": "C1"
+  },
+  {
+    "id": 916,
+    "word": "distort",
+    "pronunciation": "/dɪstˈɔɹt/",
+    "meaning": "çarpıtmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 917,
+    "word": "distortion",
+    "pronunciation": "/dɪstˈɔɹʃʌn/",
+    "meaning": "çarpıtma",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 918,
+    "word": "divulge",
+    "pronunciation": "/dɪvˈʌldʒ/",
+    "meaning": "açığa vurmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 919,
+    "word": "elicit",
+    "pronunciation": "/ɪlˈɪsɪt/",
+    "meaning": "ortaya çıkarmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 920,
+    "word": "embody",
+    "pronunciation": "/ɪmbˈɑdi/",
+    "meaning": "somutlaştırmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 921,
+    "word": "encompass",
+    "pronunciation": "/ɛnkˈʌmpʌs/",
+    "meaning": "kapsamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 922,
+    "word": "endorse",
+    "pronunciation": "/ɛndˈɔɹs/",
+    "meaning": "desteklemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 923,
+    "word": "entail",
+    "pronunciation": "/ɛntˈeɪl/",
+    "meaning": "gerektirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 924,
+    "word": "entrench",
+    "pronunciation": "/ɛntɹˈɛntʃ/",
+    "meaning": "kökleştirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 925,
+    "word": "eradicate",
+    "pronunciation": "/ɪɹˈædʌkˌeɪt/",
+    "meaning": "kökünü kazımak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 926,
+    "word": "escalate",
+    "pronunciation": "/ˈɛskʌlˌeɪt/",
+    "meaning": "tırmanmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 927,
+    "word": "exacerbate",
+    "pronunciation": "/ɪɡzˈæsɝbˌeɪt/",
+    "meaning": "kötüleştirmek",
+    "example": "Stress can exacerbate the symptoms.",
+    "exampleTranslation": "Stres belirtileri kötüleştirebilir.",
+    "level": "C1"
+  },
+  {
+    "id": 928,
+    "word": "exemplify",
+    "pronunciation": "/ɪɡzˈɛmplʌfˌaɪ/",
+    "meaning": "örneklendirmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 929,
+    "word": "exert",
+    "pronunciation": "/ɪɡzˈɝt/",
+    "meaning": "uygulamak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 930,
+    "word": "exhaustive",
+    "pronunciation": "/ɪɡzˈɔstɪv/",
+    "meaning": "kapsamlı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 931,
+    "word": "expenditure",
+    "pronunciation": "/ɪkspˈɛndʌtʃɝ/",
+    "meaning": "harcama",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 932,
+    "word": "expedite",
+    "pronunciation": "/ˈɛkspɪdˌaɪt/",
+    "meaning": "hızlandırmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 933,
+    "word": "explicitly",
+    "pronunciation": "/ɪksplˈɪsʌtli/",
+    "meaning": "açıkça",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 934,
+    "word": "exploit",
+    "pronunciation": "/ˈɛksplˌɔɪt/",
+    "meaning": "sömürmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 935,
+    "word": "exploitation",
+    "pronunciation": "/ˌɛksplˌɔɪtˈeɪʃʌn/",
+    "meaning": "sömürü",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 936,
+    "word": "facilitation",
+    "pronunciation": "/fʌsˌɪlʌtˈeɪʃʌn/",
+    "meaning": "kolaylaştırma",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 937,
+    "word": "fallacy",
+    "pronunciation": "/fˈælʌsi/",
+    "meaning": "yanılgı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 938,
+    "word": "foresee",
+    "pronunciation": "/fɔɹsˈi/",
+    "meaning": "öngörmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 939,
+    "word": "formulate",
+    "pronunciation": "/fˈɔɹmjʌlˌeɪt/",
+    "meaning": "formüle etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 940,
+    "word": "foster",
+    "pronunciation": "/fˈɑstɝ/",
+    "meaning": "teşvik etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 941,
+    "word": "friction",
+    "pronunciation": "/fɹˈɪkʃʌn/",
+    "meaning": "sürtüşme",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 942,
+    "word": "frivolous",
+    "pronunciation": "/fɹˈɪvʌlʌs/",
+    "meaning": "önemsiz",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 943,
+    "word": "gauge",
+    "pronunciation": "/ɡˈeɪdʒ/",
+    "meaning": "ölçmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 944,
+    "word": "hamper",
+    "pronunciation": "/hˈæmpɝ/",
+    "meaning": "engellemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 945,
+    "word": "hinder",
+    "pronunciation": "/hˈɪndɝ/",
+    "meaning": "engellemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 946,
+    "word": "hypothetical",
+    "pronunciation": "/hˌaɪpʌθˈɛtʌkʌl/",
+    "meaning": "varsayımsal",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 947,
+    "word": "imperative",
+    "pronunciation": "/ˌɪmpˈɛɹʌtɪv/",
+    "meaning": "zorunlu",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 948,
+    "word": "impede",
+    "pronunciation": "/ˌɪmpˈid/",
+    "meaning": "engellemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 949,
+    "word": "implication",
+    "pronunciation": "/ˌɪmplʌkˈeɪʃʌn/",
+    "meaning": "çıkarım",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 950,
+    "word": "inadvertent",
+    "pronunciation": "/ˌɪnʌdvˈɝtʌnt/",
+    "meaning": "kasıtsız",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 951,
+    "word": "incentivize",
+    "pronunciation": "",
+    "meaning": "teşvik etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 952,
+    "word": "inclination",
+    "pronunciation": "/ˌɪnklʌnˈeɪʃʌn/",
+    "meaning": "eğilim",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 953,
+    "word": "incompatible",
+    "pronunciation": "/ˌɪnkʌmpˈætʌbʌl/",
+    "meaning": "uyumsuz",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 954,
+    "word": "inconsistency",
+    "pronunciation": "/ˌɪnkʌnsˈɪstʌnsi/",
+    "meaning": "tutarsızlık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 955,
+    "word": "indispensable",
+    "pronunciation": "/ˌɪndɪspˈɛnsʌbʌl/",
+    "meaning": "vazgeçilmez",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 956,
+    "word": "induce",
+    "pronunciation": "/ˌɪndˈus/",
+    "meaning": "neden olmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 957,
+    "word": "inference",
+    "pronunciation": "/ˈɪnfɝʌns/",
+    "meaning": "çıkarım",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 958,
+    "word": "infer",
+    "pronunciation": "/ˌɪnfˈɝ/",
+    "meaning": "çıkarım yapmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 959,
+    "word": "infringe",
+    "pronunciation": "/ˌɪnfɹˈɪndʒ/",
+    "meaning": "ihlal etmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 960,
+    "word": "innate",
+    "pronunciation": "/ˌɪnˈeɪt/",
+    "meaning": "doğuştan",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 961,
+    "word": "intricate",
+    "pronunciation": "/ˈɪntɹʌkʌt/",
+    "meaning": "karmaşık",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 962,
+    "word": "invoke",
+    "pronunciation": "/ˌɪnvˈoʊk/",
+    "meaning": "başvurmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 963,
+    "word": "irreversible",
+    "pronunciation": "/ˌɪɹɪvˈɝsʌbʌl/",
+    "meaning": "geri döndürülemez",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 964,
+    "word": "jeopardize",
+    "pronunciation": "/dʒˈɛpɝdˌaɪz/",
+    "meaning": "tehlikeye atmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 965,
+    "word": "jurisdiction",
+    "pronunciation": "/dʒˌʊɹʌsdˈɪkʃʌn/",
+    "meaning": "yargı yetkisi",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 966,
+    "word": "legitimacy",
+    "pronunciation": "/lʌdʒˈɪtʌmʌsi/",
+    "meaning": "meşruiyet",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 967,
+    "word": "leverage",
+    "pronunciation": "/lˈɛvɝɪdʒ/",
+    "meaning": "yararlanmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 968,
+    "word": "lucrative",
+    "pronunciation": "/lˈukɹʌtɪv/",
+    "meaning": "kazançlı",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 969,
+    "word": "magnitude",
+    "pronunciation": "/mˈæɡnʌtˌud/",
+    "meaning": "büyüklük",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 970,
+    "word": "marginal",
+    "pronunciation": "/mˈɑɹdʒʌnʌl/",
+    "meaning": "marjinal",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 971,
+    "word": "meticulous",
+    "pronunciation": "/mʌtˈɪkjʌlʌs/",
+    "meaning": "titiz",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 972,
+    "word": "mitigation",
+    "pronunciation": "/mˌɪtɪɡˈeɪʃʌn/",
+    "meaning": "hafifletme",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 973,
+    "word": "nuance",
+    "pronunciation": "/nˈuɑns/",
+    "meaning": "ince ayrım",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 974,
+    "word": "obscure",
+    "pronunciation": "/ʌbskjˈʊɹ/",
+    "meaning": "belirsiz",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 975,
+    "word": "obsolete",
+    "pronunciation": "/ˈɑbsʌlˌit/",
+    "meaning": "modası geçmiş",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 976,
+    "word": "overhaul",
+    "pronunciation": "/ˈoʊvɝhˌɔl/",
+    "meaning": "kapsamlı yenileme",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 977,
+    "word": "overlap",
+    "pronunciation": "/ˈoʊvɝlˌæp/",
+    "meaning": "örtüşmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 978,
+    "word": "oversee",
+    "pronunciation": "/ˈoʊvɝsˌi/",
+    "meaning": "denetlemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 979,
+    "word": "paradigm",
+    "pronunciation": "/pˈɛɹʌdˌaɪm/",
+    "meaning": "paradigma",
+    "example": "The discovery changed the scientific paradigm.",
+    "exampleTranslation": "Keşif bilimsel paradigmayı değiştirdi.",
+    "level": "C1"
+  },
+  {
+    "id": 980,
+    "word": "paradox",
+    "pronunciation": "/pˈɛɹʌdˌɑks/",
+    "meaning": "çelişki",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 981,
+    "word": "paramount",
+    "pronunciation": "/pˈɛɹʌmˌaʊnt/",
+    "meaning": "çok önemli",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 982,
+    "word": "perpetuate",
+    "pronunciation": "/pɝpˈɛtʃʌwˌeɪt/",
+    "meaning": "sürdürmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 983,
+    "word": "pertain",
+    "pronunciation": "/pɝtˈeɪn/",
+    "meaning": "ilişkili olmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 984,
+    "word": "plausible",
+    "pronunciation": "/plˈɔzʌbʌl/",
+    "meaning": "makul",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 985,
+    "word": "pragmatic",
+    "pronunciation": "/pɹæɡmˈætɪk/",
+    "meaning": "pragmatik",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 986,
+    "word": "precedent",
+    "pronunciation": "/pɹˈɛsɪdʌnt/",
+    "meaning": "emsal",
+    "example": "The ruling set an important precedent.",
+    "exampleTranslation": "Karar önemli bir emsal oluşturdu.",
+    "level": "C1"
+  },
+  {
+    "id": 987,
+    "word": "predominant",
+    "pronunciation": "/pɹɪdˈɑmʌnʌnt/",
+    "meaning": "baskın",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 988,
+    "word": "prevalent",
+    "pronunciation": "/pɹˈɛvʌlʌnt/",
+    "meaning": "yaygın",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 989,
+    "word": "profound",
+    "pronunciation": "/pɹoʊfˈaʊnd/",
+    "meaning": "derin",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 990,
+    "word": "proliferate",
+    "pronunciation": "/pɹoʊlˈɪfɝˌeɪt/",
+    "meaning": "çoğalmak",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 991,
+    "word": "prone",
+    "pronunciation": "/pɹˈoʊn/",
+    "meaning": "yatkın",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 992,
+    "word": "proponent",
+    "pronunciation": "/pɹʌpˈoʊnʌnt/",
+    "meaning": "savunucu",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 993,
+    "word": "rebut",
+    "pronunciation": "/ɹɪbˈʌt/",
+    "meaning": "çürütmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 994,
+    "word": "recurrence",
+    "pronunciation": "/ɹɪkˈɝʌns/",
+    "meaning": "tekrarlama",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 995,
+    "word": "redundant",
+    "pronunciation": "/ɹɪdˈʌndʌnt/",
+    "meaning": "gereksiz",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 996,
+    "word": "reiterate",
+    "pronunciation": "/ɹiˈɪtɝˌeɪt/",
+    "meaning": "yinelemek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 997,
+    "word": "relinquish",
+    "pronunciation": "/ɹɪlˈɪŋkwɪʃ/",
+    "meaning": "vazgeçmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 998,
+    "word": "repercussion",
+    "pronunciation": "/ɹˌipɝkˈʌʃʌn/",
+    "meaning": "olumsuz sonuç",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 999,
+    "word": "rescind",
+    "pronunciation": "/ɹɪsˈɪnd/",
+    "meaning": "feshetmek",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  },
+  {
+    "id": 1000,
+    "word": "retrospective",
+    "pronunciation": "/ɹˌɛtɹʌspˈɛktɪv/",
+    "meaning": "geriye dönük",
+    "example": "",
+    "exampleTranslation": "",
+    "level": "C1"
+  }
+]

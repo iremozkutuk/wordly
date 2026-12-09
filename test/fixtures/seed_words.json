@@ -1,0 +1,302 @@
+[
+  {
+    "id": "a1-000",
+    "level": "A1",
+    "english": "apple",
+    "turkish": "elma",
+    "pronunciation": "/ˈæp.əl/",
+    "example": "I eat an apple every day.",
+    "translation": "Her gün bir elma yerim.",
+    "category": "Food"
+  },
+  {
+    "id": "a1-001",
+    "level": "A1",
+    "english": "friend",
+    "turkish": "arkadaş",
+    "pronunciation": "/frend/",
+    "example": "She is my best friend.",
+    "translation": "O benim en iyi arkadaşım.",
+    "category": "People"
+  },
+  {
+    "id": "a1-002",
+    "level": "A1",
+    "english": "happy",
+    "turkish": "mutlu",
+    "pronunciation": "/ˈhæp.i/",
+    "example": "I am happy to see you.",
+    "translation": "Seni gördüğüme mutluyum.",
+    "category": "Feelings"
+  },
+  {
+    "id": "a1-003",
+    "level": "A1",
+    "english": "learn",
+    "turkish": "öğrenmek",
+    "pronunciation": "/lɜːn/",
+    "example": "We learn something new every day.",
+    "translation": "Her gün yeni bir şey öğreniriz.",
+    "category": "Daily life"
+  },
+  {
+    "id": "a1-004",
+    "level": "A1",
+    "english": "morning",
+    "turkish": "sabah",
+    "pronunciation": "/ˈmɔː.nɪŋ/",
+    "example": "I walk in the morning.",
+    "translation": "Sabah yürürüm.",
+    "category": "Daily life"
+  },
+  {
+    "id": "a1-005",
+    "level": "A1",
+    "english": "water",
+    "turkish": "su",
+    "pronunciation": "/ˈwɔː.tə/",
+    "example": "Please drink some water.",
+    "translation": "Lütfen biraz su iç.",
+    "category": "Food"
+  },
+  {
+    "id": "a2-006",
+    "level": "A2",
+    "english": "journey",
+    "turkish": "yolculuk",
+    "pronunciation": "/ˈdʒɜː.ni/",
+    "example": "Our journey starts today.",
+    "translation": "Yolculuğumuz bugün başlıyor.",
+    "category": "Travel"
+  },
+  {
+    "id": "a2-007",
+    "level": "A2",
+    "english": "quiet",
+    "turkish": "sessiz",
+    "pronunciation": "/ˈkwaɪ.ət/",
+    "example": "This is a quiet place.",
+    "translation": "Burası sessiz bir yer.",
+    "category": "Daily life"
+  },
+  {
+    "id": "a2-008",
+    "level": "A2",
+    "english": "improve",
+    "turkish": "geliştirmek",
+    "pronunciation": "/ɪmˈpruːv/",
+    "example": "Reading helps improve your English.",
+    "translation": "Okumak İngilizceni geliştirmeye yardımcı olur.",
+    "category": "Learning"
+  },
+  {
+    "id": "a2-009",
+    "level": "A2",
+    "english": "choose",
+    "turkish": "seçmek",
+    "pronunciation": "/tʃuːz/",
+    "example": "Choose a book you like.",
+    "translation": "Sevdiğin bir kitabı seç.",
+    "category": "Daily life"
+  },
+  {
+    "id": "a2-010",
+    "level": "A2",
+    "english": "weather",
+    "turkish": "hava durumu",
+    "pronunciation": "/ˈweð.ə/",
+    "example": "The weather is lovely today.",
+    "translation": "Bugün hava çok güzel.",
+    "category": "Nature"
+  },
+  {
+    "id": "a2-011",
+    "level": "A2",
+    "english": "promise",
+    "turkish": "söz vermek",
+    "pronunciation": "/ˈprɒm.ɪs/",
+    "example": "I promise to help you.",
+    "translation": "Sana yardım edeceğime söz veriyorum.",
+    "category": "People"
+  },
+  {
+    "id": "b1-012",
+    "level": "B1",
+    "english": "discover",
+    "turkish": "keşfetmek",
+    "pronunciation": "/dɪˈskʌv.ə/",
+    "example": "There is always something to discover.",
+    "translation": "Her zaman keşfedecek bir şey vardır.",
+    "category": "Learning"
+  },
+  {
+    "id": "b1-013",
+    "level": "B1",
+    "english": "purpose",
+    "turkish": "amaç",
+    "pronunciation": "/ˈpɜː.pəs/",
+    "example": "Every small step has a purpose.",
+    "translation": "Her küçük adımın bir amacı vardır.",
+    "category": "Learning"
+  },
+  {
+    "id": "b1-014",
+    "level": "B1",
+    "english": "confident",
+    "turkish": "kendine güvenen",
+    "pronunciation": "/ˈkɒn.fɪ.dənt/",
+    "example": "Practice makes you more confident.",
+    "translation": "Pratik yapmak seni daha özgüvenli yapar.",
+    "category": "Feelings"
+  },
+  {
+    "id": "b1-015",
+    "level": "B1",
+    "english": "achieve",
+    "turkish": "başarmak",
+    "pronunciation": "/əˈtʃiːv/",
+    "example": "You can achieve your goals.",
+    "translation": "Hedeflerini başarabilirsin.",
+    "category": "Learning"
+  },
+  {
+    "id": "b1-016",
+    "level": "B1",
+    "english": "opportunity",
+    "turkish": "fırsat",
+    "pronunciation": "/ˌɒp.əˈtʃuː.nə.ti/",
+    "example": "This is an opportunity to learn.",
+    "translation": "Bu bir öğrenme fırsatı.",
+    "category": "Learning"
+  },
+  {
+    "id": "b1-017",
+    "level": "B1",
+    "english": "although",
+    "turkish": "rağmen",
+    "pronunciation": "/ɔːlˈðəʊ/",
+    "example": "Although it rained, we went outside.",
+    "translation": "Yağmur yağmasına rağmen dışarı çıktık.",
+    "category": "Daily life"
+  },
+  {
+    "id": "b2-018",
+    "level": "B2",
+    "english": "resilient",
+    "turkish": "dayanıklı",
+    "pronunciation": "/rɪˈzɪl.i.ənt/",
+    "example": "She remained resilient through change.",
+    "translation": "Değişim boyunca dayanıklı kaldı.",
+    "category": "Feelings"
+  },
+  {
+    "id": "b2-019",
+    "level": "B2",
+    "english": "perspective",
+    "turkish": "bakış açısı",
+    "pronunciation": "/pəˈspek.tɪv/",
+    "example": "Travel gives you a new perspective.",
+    "translation": "Seyahat sana yeni bir bakış açısı kazandırır.",
+    "category": "Travel"
+  },
+  {
+    "id": "b2-020",
+    "level": "B2",
+    "english": "embrace",
+    "turkish": "benimsemek",
+    "pronunciation": "/ɪmˈbreɪs/",
+    "example": "Learn to embrace new ideas.",
+    "translation": "Yeni fikirleri benimsemeyi öğren.",
+    "category": "Learning"
+  },
+  {
+    "id": "b2-021",
+    "level": "B2",
+    "english": "thrive",
+    "turkish": "gelişip serpilmek",
+    "pronunciation": "/θraɪv/",
+    "example": "Plants thrive in sunlight.",
+    "translation": "Bitkiler güneş ışığında gelişip serpilir.",
+    "category": "Nature"
+  },
+  {
+    "id": "b2-022",
+    "level": "B2",
+    "english": "deliberate",
+    "turkish": "kasıtlı; bilinçli",
+    "pronunciation": "/dɪˈlɪb.ər.ət/",
+    "example": "It was a deliberate choice.",
+    "translation": "Bu bilinçli bir seçimdi.",
+    "category": "Daily life"
+  },
+  {
+    "id": "b2-023",
+    "level": "B2",
+    "english": "meaningful",
+    "turkish": "anlamlı",
+    "pronunciation": "/ˈmiː.nɪŋ.fəl/",
+    "example": "We had a meaningful conversation.",
+    "translation": "Anlamlı bir sohbet ettik.",
+    "category": "People"
+  },
+  {
+    "id": "c1-024",
+    "level": "C1",
+    "english": "serendipity",
+    "turkish": "güzel bir tesadüf",
+    "pronunciation": "/ˌser.ənˈdɪp.ə.ti/",
+    "example": "Finding that book was pure serendipity.",
+    "translation": "O kitabı bulmak güzel bir tesadüftü.",
+    "category": "Daily life"
+  },
+  {
+    "id": "c1-025",
+    "level": "C1",
+    "english": "nuance",
+    "turkish": "ince ayrıntı",
+    "pronunciation": "/ˈnjuː.ɑːns/",
+    "example": "She understands every nuance of the language.",
+    "translation": "Dilin her ince ayrıntısını anlıyor.",
+    "category": "Learning"
+  },
+  {
+    "id": "c1-026",
+    "level": "C1",
+    "english": "eloquent",
+    "turkish": "etkili ve güzel konuşan",
+    "pronunciation": "/ˈel.ə.kwənt/",
+    "example": "He gave an eloquent speech.",
+    "translation": "Etkileyici bir konuşma yaptı.",
+    "category": "People"
+  },
+  {
+    "id": "c1-027",
+    "level": "C1",
+    "english": "ephemeral",
+    "turkish": "kısa ömürlü; geçici",
+    "pronunciation": "/ɪˈfem.ər.əl/",
+    "example": "The beauty of the sunset is ephemeral.",
+    "translation": "Gün batımının güzelliği geçicidir.",
+    "category": "Nature"
+  },
+  {
+    "id": "c1-028",
+    "level": "C1",
+    "english": "meticulous",
+    "turkish": "titiz",
+    "pronunciation": "/məˈtɪk.jə.ləs/",
+    "example": "Her research was meticulous.",
+    "translation": "Araştırması titizdi.",
+    "category": "Learning"
+  },
+  {
+    "id": "c1-029",
+    "level": "C1",
+    "english": "perseverance",
+    "turkish": "azim",
+    "pronunciation": "/ˌpɜː.sɪˈvɪə.rəns/",
+    "example": "Perseverance helped her succeed.",
+    "translation": "Azim onun başarılı olmasına yardımcı oldu.",
+    "category": "Learning"
+  }
+]
